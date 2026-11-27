@@ -1,0 +1,12 @@
+{
+  "appId": "com.telugutv.ultra",
+  "appName": "Telugu Ultra TV",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": true
+  }
+}
