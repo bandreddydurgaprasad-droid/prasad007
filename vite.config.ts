@@ -1,14 +1,39 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
-import { defineConfig } from 'vite';
+import { defineConfig, Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { handleYouTubeApiRequest } from './src/server/youtubeApiServer';
+import { handleStreamResolverRequest } from './src/server/streamResolverServer';
+
+function youtubeApiPlugin(): Plugin {
+  return {
+    name: 'youtube-api-server-middleware',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        if (req.url && req.url.startsWith('/api/youtube')) {
+          const handled = await handleYouTubeApiRequest(req, res);
+          if (handled) return;
+        }
+        if (req.url && req.url.startsWith('/api/stream')) {
+          const handled = await handleStreamResolverRequest(req, res);
+          if (handled) return;
+        }
+        next();
+      });
+    },
+  };
+}
 
 export default defineConfig(() => {
+  const basePath = process.env.VITE_BASE_PATH || '/';
+
   return {
+    base: basePath,
     plugins: [
       react(),
       tailwindcss(),
+      youtubeApiPlugin(),
       VitePWA({
         registerType: 'autoUpdate',
         includeAssets: [
@@ -52,6 +77,7 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,jpg}'],
           runtimeCaching: [
             {
@@ -93,6 +119,17 @@ export default defineConfig(() => {
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
+      },
+    },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks: {
+            'vendor-react': ['react', 'react-dom'],
+            'vendor-hls': ['hls.js'],
+            'vendor-icons': ['lucide-react'],
+          },
+        },
       },
     },
     server: {

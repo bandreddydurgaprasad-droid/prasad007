@@ -3,7 +3,7 @@ import { Channel, ChannelCategory } from '../types';
 export const RAW_NOTEPAD_DEFAULT = `TV9 TELUGU:https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
 NTV NEWS:https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
 V6 NEWS:https://mumbai-edge.smartplaytv.in/V6News/index.m3u8
-ETV AP:https://d1g35elx8qnif3.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_AP_H264_cloud_in/index.m3u8
+ETV AP:https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8
 TV5 NEWS:https://mumbai-edge.smartplaytv.in/TV5Telugu/index.m3u8
 SAKSHI TV:https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/sakshi_nim_https/240122/sakshi/playlist.m3u8
 ABN ANDHRA JYOTHI:https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8
@@ -14,7 +14,13 @@ BRK NEWS:https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8
 99TV:https://www.youtube.com/watch?v=4AzR_uMuZfw
 HMTV:https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8
 T NEWS:https://mumbai-edge.smartplaytv.in/TNews/index.m3u8
-I_NEWS:https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8
+I_NEWS:https://cdn.pishow.tv/ott/live/411/master.m3u8
+SATYA INFOCUS TELUGU:https://www.youtube.com/watch?v=L1LP9UbF188
+CHANAKYA NEWS TELUGU:https://www.youtube.com/watch?v=IBXrCrdBs0w
+MEDIA TODAY TELUGU:https://www.youtube.com/watch?v=oZ2UHalUfxM
+JAI BHEEM TV:https://www.youtube.com/watch?v=-mV6ZqAP87A
+KTV NEWS:https://www.youtube.com/watch?v=Kucdpv1dHaY
+ETV LIFE:https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8
 
 CVR NEWS:https://www.youtube.com/watch?v=SChm4DyivOU
 CVR HEALTH:https://www.youtube.com/watch?v=GgQQEGY3Vp8
@@ -23,53 +29,70 @@ TCN NEWS:https://www.youtube.com/watch?v=uM7PHpgxK1Q
 PRIME9 NEWS:https://mumt01.tangotv.in/O5aw8Zn3PRIME9NEWS/index.m3u8
 METRO TV:https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
 MAHAA NEWS:https://mumt07.tangotv.in/zHjX9OFlMAHAANEWS/index.m3u8
-MAHAA MAX:https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
-TOLLY TV:https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8
+MAHAA MAX:https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
+TOLLY TV:https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8
 STUDIO YUVA:https://mumt01.tangotv.in/O5aw8Zn3STUDIOYUVA/index.m3u8
 VANITHA TV:https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
 EXPRESS TV:https://www.youtube.com/watch?v=yVn-GtS2gqQ
-NAAPTOL TELUGU:https://www.youtube.com/watch?v=F3G3YxW5g5A
+NAAPTOL TELUGU:https://www.youtube.com/watch?v=8YskrKP96mE
 VISSA TV:https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
-AP PRIME TV:https://mumt01.tangotv.in/O5aw8Zn3APPRIME/index.m3u8
+AP PRIME TV:https://www.youtube.com/watch?v=II_m28Bm-iM
 
 MANA TV AP:https://www.youtube.com/watch?v=fFsBdBE6UJg
 T-SAT VIDYA:https://www.youtube.com/watch?v=fFsBdBE6UJg
 T-SAT NIPUNA:https://www.youtube.com/watch?v=2f6fbE0lOj0
-T-SAT NETWORK:https://www.youtube.com/watch?v=3B1xbIiGejs
+T-SAT NETWORK:https://www.youtube.com/watch?v=ze8a2CBDVeI
 DD SAPTAGIRI EDUCATION:https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
 DD YADAGIRI EDUCATION:https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
 PM EVIDYA TELUGU:https://www.youtube.com/watch?v=fFsBdBE6UJg
-BRAOU EDUCATION:https://www.youtube.com/watch?v=XmAP0Ps_kPI
+BRAOU EDUCATION:https://www.youtube.com/watch?v=MKheuDzvQsc
 
-BHAKTHI TV:https://www.youtube.com/watch?v=hsNPaF8JlzU
-HARE KRSNA TV:https://www.youtube.com/watch?v=kYJvA5Psh_o
-HINDHUDHARMAM TV:https://www.youtube.com/watch?v=bj3m27J9bxI
+BHAKTHI TV:https://cdn.pishow.tv/ott/live/397/master.m3u8
+HARE KRSNA TV:https://www.youtube.com/watch?v=SXALgikY3NM
+HINDHUDHARMAM TV:https://www.youtube.com/watch?v=YLH3baLUvvU
 SVBC TTD:https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8
-SUBHAVAARTHA:https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8
+SANATHAN TV:https://www.youtube.com/watch?v=Ogt93GGAfN8
+KTV BHAKTHI:https://www.youtube.com/watch?v=SXALgikY3NM
+JOGULAMBA TV:https://www.youtube.com/watch?v=xQ7tOaPeww0
+SUBHAVAARTHA:https://www.youtube.com/watch?v=dSxZ9zayVOc
 AASTHA TELUGU:https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/playlist.m3u8
 PMC TV:https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
-YUPP VEDA:https://www.yupptv.com/channels/yupptv-veda/live
+YUPP VEDA:https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
-SITI CINEMA:https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/siti-movies/manifest.m3u8
-HATHWAY MOVIES:https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/hathway-telugu/manifest.m3u8
-LOCAL TALKIES:https://www.youtube.com/watch?v=fXvV0M9p4kE
-CLASSIC MOVIES:https://www.youtube.com/watch?v=132Xv_w_0Zg
+SITI CINEMA:https://www.youtube.com/watch?v=DNdWH0sjOnI
+HATHWAY MOVIES:https://www.youtube.com/watch?v=hFtD04G1h-g
+K TV:https://www.youtube.com/watch?v=Kucdpv1dHaY
+KTV OLD MOVIES:https://www.youtube.com/watch?v=uzx5ObaAr98
+TOLLYWOOD TV:https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8
+TOLLYWOOD PLUS:https://www.youtube.com/watch?v=k8dsD9y_m4E
+SUPERFINE FILMS TELUGU:https://www.youtube.com/watch?v=ymO9x3Y-vGw
+ETV CINEMA:https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8
+LOCAL TALKIES:https://www.youtube.com/watch?v=B2tTOjsan-E
+CLASSIC MOVIES:https://www.youtube.com/watch?v=uzx5ObaAr98
 TELUGU ONE:https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
-ETV TELUGU:https://bx-tv.com/watch/etv-telugu-b63695
-MANGO TV:https://bx-tv.com/watch/mango-mobile-tv-71b04e
+ETV TELUGU:https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16KSW.m3u8
+MANGO TV:https://www.youtube.com/watch?v=NBQWhLwCv5Y
 STUDIO ONE PLUS:https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8
-TANA TV:https://www.youtube.com/watch?v=EEVACQQms3M
-IDREAM MOVIES:https://www.youtube.com/watch?v=35Uu61pE7aE
-SHALIMAR CINEMA:https://www.youtube.com/watch?v=8kY2p8W42u0
+TANA TV:https://www.youtube.com/watch?v=JpNdYC9cAPA
+IDREAM MOVIES:https://www.youtube.com/watch?v=PVOwSwVFuBc
+SHALIMAR CINEMA:https://www.youtube.com/watch?v=3iHHGOok76s
 
 ADITYA MUSIC:https://www.youtube.com/live/s4zM_iSE6J0?si=hKIA8IzIkHBBWADM
 GEMINI MUSIC:https://www.youtube.com/live/s4zM_iSE6J0?si=hKIA8IzIkHBBWADM
-SUN MUSIC:https://www.youtube.com/watch?v=5rG4n6yWj4g
-RAJ MUSIC:https://bx-tv.com/watch/raj-musix-telugu-41548b
-ETV JOSH:https://www.youtube.com/live/LSzQR-64gzg?si=lUpvs6h4tBHNEsgA
+SUN MUSIC:https://www.youtube.com/watch?v=t7G5plbq6oo
+KTV MUSIC:https://www.youtube.com/watch?v=kqxULxrV_uE
+ETV BEATS:https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+ETV PLUS:https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
+KTV COMEDY:https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
+RAJ MUSIC:https://cdn.pishow.tv/ott/live/1213/master.m3u8
+ETV JOSH:https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
 SARIGAMA:https://www.youtube.com/live/LukX1uZ_u_k?si=6d4kjkttmnou2NGl
 MAA PAATA:https://www.youtube.com/live/7xblQ-j3u_c?si=I-mo53RtML6mAjxh
-LAHARI MUSIC:https://www.youtube.com/watch?v=5rG4n6yWj4g`;
+LAHARI MUSIC:https://www.youtube.com/watch?v=kqxULxrV_uE
+
+WOW KIDZ TELUGU:https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+TELEMAX TELUGU:https://www.youtube.com/watch?v=YsqCtfCjhO8
+2 TELUGU:https://www.youtube.com/watch?v=x2YwklAQqLA`;
 
 export interface ChannelMetaInfo {
   category: Exclude<ChannelCategory, 'All' | 'Favorites'>;
@@ -136,6 +159,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Bhakthi TV',
     logo: 'https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg',
     officialWebsite: 'https://www.bhakthitv.in',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/397/master.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=d0dB3kSCMmM',
   },
   'bakthi tv': {
     category: 'Devotional',
@@ -144,6 +169,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Bhakthi TV',
     logo: 'https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg',
     officialWebsite: 'https://www.bhakthitv.in',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/397/master.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=d0dB3kSCMmM',
   },
   'bhakthi': {
     category: 'Devotional',
@@ -152,6 +179,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Bhakthi TV',
     logo: 'https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg',
     officialWebsite: 'https://www.bhakthitv.in',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/397/master.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=d0dB3kSCMmM',
   },
   'bakthi': {
     category: 'Devotional',
@@ -160,6 +189,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Bhakthi TV',
     logo: 'https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg',
     officialWebsite: 'https://www.bhakthitv.in',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/397/master.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=d0dB3kSCMmM',
   },
   'v6': {
     category: 'News',
@@ -186,7 +217,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'ETV Andhra Pradesh',
     logo: 'https://i.imgur.com/pFNCRnf.png',
     officialWebsite: 'https://www.etvbharat.com/te/!state/andhra-pradesh',
-    directHlsUrl: 'https://d1g35elx8qnif3.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_AP_H264_cloud_in/index.m3u8',
+    directHlsUrl: 'https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8',
   },
   'etv ap': {
     category: 'News',
@@ -195,7 +226,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'ETV Andhra Pradesh',
     logo: 'https://i.imgur.com/pFNCRnf.png',
     officialWebsite: 'https://www.etvbharat.com/te/!state/andhra-pradesh',
-    directHlsUrl: 'https://d1g35elx8qnif3.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_AP_H264_cloud_in/index.m3u8',
+    directHlsUrl: 'https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8',
   },
   'tv5': {
     category: 'News',
@@ -275,6 +306,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#059669',
     label: 'ETV Josh',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Josh.png',
+    directHlsUrl: 'https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8',
   },
   'aditya music': {
     category: 'Music',
@@ -282,6 +314,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#db2777',
     label: 'Aditya Music',
     logo: 'https://yt3.googleusercontent.com/ln9XRahq7NmtKgdDM0sA1g210AOyUOTmwVHwjjX3c3fDahjY85LvWUplPfl1WrFaSR-SvG7V8Q=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://www.youtube.com/@adityamusic',
   },
   'zee news': {
     category: 'News',
@@ -363,7 +396,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'hindu dharmam tv': {
     category: 'Devotional',
@@ -371,7 +405,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'hindhudharmam tv': {
     category: 'Devotional',
@@ -379,7 +414,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'hindhudharmam': {
     category: 'Devotional',
@@ -387,7 +423,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'hindhu dharmam': {
     category: 'Devotional',
@@ -395,7 +432,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'hindhu dharmam tv': {
     category: 'Devotional',
@@ -403,7 +441,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'hindhu darmam': {
     category: 'Devotional',
@@ -411,7 +450,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c2410c',
     label: 'Hindu Dharmam TV',
     logo: 'https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540',
-    officialWebsite: 'https://www.youtube.com/watch?v=bj3m27J9bxI',
+    officialWebsite: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YLH3baLUvvU',
   },
   'svvbc': {
     category: 'Devotional',
@@ -468,7 +508,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#0369a1',
     label: 'TANA TV',
     logo: 'https://yt3.ggpht.com/Ui9aoaJTFUeF9ADB6PCcg-mwbtKYR68dBu04NECAB0TLLpUm0JN4DrCB6omXt4e8eSXmbl2nog=s500-c-k-c0x00ffffff-no-rj',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=EEVACQQms3M',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=JpNdYC9cAPA',
   },
   'tolly tv': {
     category: 'Cable TV',
@@ -476,7 +516,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#7c3aed',
     label: 'Tolly TV',
     logo: 'https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png',
-    directHlsUrl: 'https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8',
+    directHlsUrl: 'https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8',
   },
   'vanitha tv': {
     category: 'Cable TV',
@@ -492,7 +532,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#0891b2',
     label: 'iNews',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png',
-    directHlsUrl: 'https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/411/master.m3u8',
   },
   'inews': {
     category: 'News',
@@ -500,7 +540,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#0891b2',
     label: 'iNews',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png',
-    directHlsUrl: 'https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/411/master.m3u8',
   },
   'nipuna': {
     category: 'Education',
@@ -548,6 +588,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Yupp Veda',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://www.yupptv.com/channels/yupptv-veda/live',
+    directHlsUrl: 'https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
   },
   'yupptv veda': {
     category: 'Devotional',
@@ -556,6 +597,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Yupp Veda',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://www.yupptv.com/channels/yupptv-veda/live',
+    directHlsUrl: 'https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
   },
   'yuppbaveda': {
     category: 'Devotional',
@@ -564,6 +606,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Yupp Veda',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://www.yupptv.com/channels/yupptv-veda/live',
+    directHlsUrl: 'https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
   },
   '99tv': {
     category: 'News',
@@ -586,6 +629,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#ea580c',
     label: 'Mango TV',
     logo: 'https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=NBQWhLwCv5Y',
   },
   'etv': {
     category: 'Entertainment',
@@ -593,6 +637,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#dc2626',
     label: 'ETV Telugu',
     logo: 'https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_HD/images/LOGO_HD/image.png',
+    directHlsUrl: 'https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16KSW.m3u8',
   },
   'asta tv': {
     category: 'Devotional',
@@ -600,6 +645,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#d97706',
     label: 'Aastha Telugu',
     logo: 'https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png?lock=720x540',
+    directHlsUrl: 'https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/playlist.m3u8',
   },
   'raj music': {
     category: 'Music',
@@ -607,6 +653,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#7c3aed',
     label: 'Raj Musix Telugu',
     logo: 'https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TELUGU/images/LOGO_HD/image.png',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/1213/master.m3u8',
   },
   'dd yadagiri': {
     category: 'Entertainment',
@@ -623,6 +670,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#1e40af',
     label: 'DD Saptagiri',
     logo: 'https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SAPTAGIRI/images/LOGO_HD/image.png',
+    directHlsUrl: 'https://cdn.pishow.tv/ott/live/22/master.m3u8',
   },
   'metro': {
     category: 'Cable TV',
@@ -680,6 +728,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#7c3aed',
     label: 'iDream Telugu Movies',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_nVnQIDi1gMc-4cunb63p1PAl_zfozOWocAva8Ov56NYHw=s500-c-k-c0x00ffffff-no-rj',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=PVOwSwVFuBc',
   },
   'shalimar cinema': {
     category: 'Movies',
@@ -687,6 +736,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#c026d3',
     label: 'Shalimar Telugu Cinema',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_mrLgYC70ISFQndKsxnDZOdjSkiEU2emfgAw7GBn62d234=s500-c-k-c0x00ffffff-no-rj',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=3iHHGOok76s',
   },
   'lahari music': {
     category: 'Music',
@@ -694,6 +744,8 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#2563eb',
     label: 'Lahari Music Telugu',
     logo: 'https://yt3.ggpht.com/Qbi5uphzRSBI-MR3udMVPQZGjDrtxrRqTx4vVZerkSmRy6oZ_JbkQoOl8fi_SGV1hR0u9GJR=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://www.youtube.com/@LahariMusicIndia',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=kqxULxrV_uE',
   },
   // --- LOCAL CABLE TV TELUGU CHANNELS ---
   'cvr news': {
@@ -772,7 +824,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#be123c',
     label: 'Mahaa Max',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Mahaa_Max.png',
-    directHlsUrl: 'https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8',
+    directHlsUrl: 'https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8',
   },
   'studio yuva': {
     category: 'Cable TV',
@@ -835,7 +887,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'T-SAT Network',
     logo: 'https://yt3.googleusercontent.com/_xvprASQwB_XoWe0qp0XA6q3PUgolYOwTeItcsoV_hUeI4LWFfh7kxxC2POee_GfHxRjeu5t=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://tsat.tv',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=3B1xbIiGejs',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=ze8a2CBDVeI',
   },
   'tsat': {
     category: 'Education',
@@ -887,7 +939,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'BRAOU Education',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://braou.ac.in',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=XmAP0Ps_kPI',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=MKheuDzvQsc',
   },
   'subhavaartha': {
     category: 'Devotional',
@@ -895,7 +947,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#059669',
     label: 'Subhavaartha TV',
     logo: 'https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUBHAVAARTHA/images/LOGO_HD/image.png',
-    directHlsUrl: 'https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=dSxZ9zayVOc',
   },
 
   // --- NAAPTOL TELUGU ---
@@ -906,7 +958,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Naaptol Telugu',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Telugu_Naaptol.png',
     officialWebsite: 'https://www.naaptol.com',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=F3G3YxW5g5A',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=8YskrKP96mE',
   },
   'naaptol': {
     category: 'Cable TV',
@@ -915,7 +967,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Naaptol Telugu',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Telugu_Naaptol.png',
     officialWebsite: 'https://www.naaptol.com',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=F3G3YxW5g5A',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=8YskrKP96mE',
   },
 
   // --- VISSA TV ---
@@ -925,7 +977,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#d97706',
     label: 'Vissa TV',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Vissa_TV.png',
-    officialWebsite: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
+    directHlsUrl: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
   },
   'vissa tv': {
     category: 'Cable TV',
@@ -933,7 +985,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#d97706',
     label: 'Vissa TV',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Vissa_TV.png',
-    officialWebsite: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
+    directHlsUrl: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
   },
   'vissa': {
     category: 'Cable TV',
@@ -941,7 +993,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#d97706',
     label: 'Vissa TV',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Vissa_TV.png',
-    officialWebsite: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
+    directHlsUrl: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
   },
 
   // --- HARE KRSNA TV ---
@@ -952,7 +1004,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hare Krsna TV',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://harekrsnatv.com',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=kYJvA5Psh_o',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=SXALgikY3NM',
   },
   'hare krishna tv': {
     category: 'Devotional',
@@ -961,7 +1013,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hare Krsna TV',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://harekrsnatv.com',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=kYJvA5Psh_o',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=SXALgikY3NM',
   },
   'hare krsna': {
     category: 'Devotional',
@@ -970,7 +1022,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hare Krsna TV',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://harekrsnatv.com',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=kYJvA5Psh_o',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=SXALgikY3NM',
   },
   'hare krishna': {
     category: 'Devotional',
@@ -979,7 +1031,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hare Krsna TV',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_kXlQCvul5XVRV4i_WQkqvECjObH3nF9yYpWtSMG22XwQ=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://harekrsnatv.com',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=kYJvA5Psh_o',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=SXALgikY3NM',
   },
 
   // --- CVR HEALTH (Additional aliases) ---
@@ -1037,7 +1089,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'AP Prime TV',
     logo: 'https://yt3.googleusercontent.com/61wESjytxYFafnKZU-RGdT2u7ETOjF5quYaIOIDhIhGHaitj5xcAo31LHKsMXkOlNNcMnKUm6uY=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://apprimetv.com/',
-    directHlsUrl: 'https://mumt01.tangotv.in/O5aw8Zn3APPRIME/index.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=II_m28Bm-iM',
   },
   'ap prime': {
     category: 'Cable TV',
@@ -1046,7 +1098,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'AP Prime TV',
     logo: 'https://yt3.googleusercontent.com/61wESjytxYFafnKZU-RGdT2u7ETOjF5quYaIOIDhIhGHaitj5xcAo31LHKsMXkOlNNcMnKUm6uY=s500-c-k-c0x00ffffff-no-rj',
     officialWebsite: 'https://apprimetv.com/',
-    directHlsUrl: 'https://mumt01.tangotv.in/O5aw8Zn3APPRIME/index.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=II_m28Bm-iM',
   },
 
   // --- SITI CINEMA / SITI MOVIES ---
@@ -1057,7 +1109,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Siti Cinema',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Siti_Movies.png',
     officialWebsite: 'https://www.sitinetworks.com',
-    directHlsUrl: 'https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/siti-movies/manifest.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=DNdWH0sjOnI',
   },
   'siti movies': {
     category: 'Movies',
@@ -1066,7 +1118,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Siti Movies',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Siti_Movies.png',
     officialWebsite: 'https://www.sitinetworks.com',
-    directHlsUrl: 'https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/siti-movies/manifest.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=DNdWH0sjOnI',
   },
   'siti': {
     category: 'Movies',
@@ -1075,6 +1127,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Siti Cinema',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Siti_Movies.png',
     officialWebsite: 'https://www.sitinetworks.com',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=DNdWH0sjOnI',
   },
 
   // --- HATHWAY MOVIES ---
@@ -1085,7 +1138,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hathway Movies',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Hathway_Movies.png',
     officialWebsite: 'https://www.hathway.com',
-    directHlsUrl: 'https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/hathway-telugu/manifest.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=hFtD04G1h-g',
   },
   'hathway telugu': {
     category: 'Movies',
@@ -1094,7 +1147,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hathway Movies',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Hathway_Movies.png',
     officialWebsite: 'https://www.hathway.com',
-    directHlsUrl: 'https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/hathway-telugu/manifest.m3u8',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=hFtD04G1h-g',
   },
   'hathway': {
     category: 'Movies',
@@ -1103,6 +1156,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Hathway Movies',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Hathway_Movies.png',
     officialWebsite: 'https://www.hathway.com',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=hFtD04G1h-g',
   },
 
   // --- LOCAL TALKIES ---
@@ -1112,7 +1166,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#dc2626',
     label: 'Local Talkies',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_mrLgYC70ISFQndKsxnDZOdjSkiEU2emfgAw7GBn62d234=s500-c-k-c0x00ffffff-no-rj',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=fXvV0M9p4kE',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=B2tTOjsan-E',
   },
   'local talkies': {
     category: 'Movies',
@@ -1120,7 +1174,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#dc2626',
     label: 'Local Talkies',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_mrLgYC70ISFQndKsxnDZOdjSkiEU2emfgAw7GBn62d234=s500-c-k-c0x00ffffff-no-rj',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=fXvV0M9p4kE',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=B2tTOjsan-E',
   },
 
   // --- CLASSIC MOVIES ---
@@ -1130,7 +1184,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#b45309',
     label: 'Classic Movies',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_nVnQIDi1gMc-4cunb63p1PAl_zfozOWocAva8Ov56NYHw=s500-c-k-c0x00ffffff-no-rj',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=132Xv_w_0Zg',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=uzx5ObaAr98',
   },
   'classic cinema': {
     category: 'Movies',
@@ -1138,7 +1192,493 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     logoColor: '#b45309',
     label: 'Classic Movies',
     logo: 'https://yt3.googleusercontent.com/ytc/AIdro_nVnQIDi1gMc-4cunb63p1PAl_zfozOWocAva8Ov56NYHw=s500-c-k-c0x00ffffff-no-rj',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=132Xv_w_0Zg',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=uzx5ObaAr98',
+  },
+
+  // --- K TV (KTV NEW MOVIES) ---
+  'k tv': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'k-tv': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'ktv': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'ktv movies': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'ktv new movies': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'ktv-new-movies': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'bhoomtv': {
+    category: 'Movies',
+    epg: 'K TV: Non-Stop 24x7 Cinema Blockbusters & Super Hit Premieres',
+    logoColor: '#e11d48',
+    label: 'K TV',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-new-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+
+  // --- KTV OLD MOVIES ---
+  'ktv old movies': {
+    category: 'Movies',
+    epg: 'KTV Old Movies: Golden Era Telugu Nostalgic Classics & Evergreen Hits',
+    logoColor: '#e11d48',
+    label: 'KTV Old Movies',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-old-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=uzx5ObaAr98',
+  },
+  'ktv-old-movies': {
+    category: 'Movies',
+    epg: 'KTV Old Movies: Golden Era Telugu Nostalgic Classics & Evergreen Hits',
+    logoColor: '#e11d48',
+    label: 'KTV Old Movies',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-old-movies/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=uzx5ObaAr98',
+  },
+
+  // --- KTV MUSIC ---
+  'ktv music': {
+    category: 'Music',
+    epg: 'KTV Music: 24x7 Non-Stop Tollywood Melodies & Chartbusters',
+    logoColor: '#e11d48',
+    label: 'KTV Music',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-music/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=kqxULxrV_uE',
+  },
+  'ktv-music': {
+    category: 'Music',
+    epg: 'KTV Music: 24x7 Non-Stop Tollywood Melodies & Chartbusters',
+    logoColor: '#e11d48',
+    label: 'KTV Music',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-music/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=kqxULxrV_uE',
+  },
+
+  // --- KTV COMEDY ---
+  'ktv comedy': {
+    category: 'Entertainment',
+    epg: 'KTV Comedy: Non-Stop Tollywood Comedy Scenes, Hilarious Sketches & Pranks',
+    logoColor: '#f97316',
+    label: 'KTV Comedy',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-comedy/',
+    directHlsUrl: 'https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8',
+  },
+  'ktv-comedy': {
+    category: 'Entertainment',
+    epg: 'KTV Comedy: Non-Stop Tollywood Comedy Scenes, Hilarious Sketches & Pranks',
+    logoColor: '#f97316',
+    label: 'KTV Comedy',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-comedy/',
+    directHlsUrl: 'https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8',
+  },
+
+  // --- KTV BHAKTHI ---
+  'ktv bhakthi': {
+    category: 'Devotional',
+    epg: 'KTV Bhakthi: Daily Puja, Stotras, Pravachanams & Spiritual Melodies',
+    logoColor: '#ea580c',
+    label: 'KTV Bhakthi',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-bhakthi/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=SXALgikY3NM',
+  },
+  'ktv-bhakthi': {
+    category: 'Devotional',
+    epg: 'KTV Bhakthi: Daily Puja, Stotras, Pravachanams & Spiritual Melodies',
+    logoColor: '#ea580c',
+    label: 'KTV Bhakthi',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-bhakthi/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=SXALgikY3NM',
+  },
+
+  // --- KTV NEWS ---
+  'ktv news': {
+    category: 'News',
+    epg: 'KTV News: Breaking Headlines, Fast News & Regional Telugu Bulletins',
+    logoColor: '#dc2626',
+    label: 'KTV News',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-news/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+  'ktv-news': {
+    category: 'News',
+    epg: 'KTV News: Breaking Headlines, Fast News & Regional Telugu Bulletins',
+    logoColor: '#dc2626',
+    label: 'KTV News',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/KTV_India_logo.png',
+    officialWebsite: 'https://bhoomtv.org/live/ktv-news/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Kucdpv1dHaY',
+  },
+
+  // --- TOLLYWOOD TV & PLUS ---
+  'tollywood tv': {
+    category: 'Movies',
+    epg: 'Tollywood TV: Telugu Cinema News, Star Interviews & Movie Trailers',
+    logoColor: '#b45309',
+    label: 'Tollywood TV',
+    logo: generateLogoUrl('Tollywood TV', '#b45309'),
+    officialWebsite: 'https://bhoomtv.org/live/tollywood-tv/',
+    directHlsUrl: 'https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8',
+  },
+  'tollywood-tv': {
+    category: 'Movies',
+    epg: 'Tollywood TV: Telugu Cinema News, Star Interviews & Movie Trailers',
+    logoColor: '#b45309',
+    label: 'Tollywood TV',
+    logo: generateLogoUrl('Tollywood TV', '#b45309'),
+    officialWebsite: 'https://bhoomtv.org/live/tollywood-tv/',
+    directHlsUrl: 'https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8',
+  },
+  'tollywood plus': {
+    category: 'Movies',
+    epg: 'Tollywood Plus: Telugu Action Blockbusters, Movie Gossips & Special Features',
+    logoColor: '#b45309',
+    label: 'Tollywood Plus',
+    logo: generateLogoUrl('Tollywood Plus', '#92400e'),
+    officialWebsite: 'https://bhoomtv.org/live/tollywood-plus/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=k8dsD9y_m4E',
+  },
+  'tollywood-plus': {
+    category: 'Movies',
+    epg: 'Tollywood Plus: Telugu Action Blockbusters, Movie Gossips & Special Features',
+    logoColor: '#b45309',
+    label: 'Tollywood Plus',
+    logo: generateLogoUrl('Tollywood Plus', '#92400e'),
+    officialWebsite: 'https://bhoomtv.org/live/tollywood-plus/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=k8dsD9y_m4E',
+  },
+
+  // --- SUPERFINE FILMS TELUGU ---
+  'superfine films telugu': {
+    category: 'Movies',
+    epg: 'Superfine Films Telugu: Premium Telugu Feature Films & Cinema Cinema',
+    logoColor: '#dc2626',
+    label: 'Superfine Films Telugu',
+    logo: generateLogoUrl('Superfine Films', '#b91c1c'),
+    officialWebsite: 'https://bhoomtv.org/live/superfine-films-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=ymO9x3Y-vGw',
+  },
+  'superfine-films-telugu': {
+    category: 'Movies',
+    epg: 'Superfine Films Telugu: Premium Telugu Feature Films & Cinema Cinema',
+    logoColor: '#dc2626',
+    label: 'Superfine Films Telugu',
+    logo: generateLogoUrl('Superfine Films', '#b91c1c'),
+    officialWebsite: 'https://bhoomtv.org/live/superfine-films-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=ymO9x3Y-vGw',
+  },
+  'superfine films': {
+    category: 'Movies',
+    epg: 'Superfine Films Telugu: Premium Telugu Feature Films & Cinema Cinema',
+    logoColor: '#dc2626',
+    label: 'Superfine Films Telugu',
+    logo: generateLogoUrl('Superfine Films', '#b91c1c'),
+    officialWebsite: 'https://bhoomtv.org/live/superfine-films-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=ymO9x3Y-vGw',
+  },
+
+  // --- ETV CINEMA (ETV NETWORK) ---
+  'etv cinema': {
+    category: 'Movies',
+    epg: 'ETV Cinema: Round-The-Clock Telugu Blockbusters, Premiere Classics & Cinema Varadhi',
+    logoColor: '#0284c7',
+    label: 'ETV Cinema',
+    logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema.png',
+    officialWebsite: 'https://bhoomtv.org/live/etv-cinema/',
+    directHlsUrl: 'https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8',
+  },
+  'etv-cinema': {
+    category: 'Movies',
+    epg: 'ETV Cinema: Round-The-Clock Telugu Blockbusters, Premiere Classics & Cinema Varadhi',
+    logoColor: '#0284c7',
+    label: 'ETV Cinema',
+    logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema.png',
+    officialWebsite: 'https://bhoomtv.org/live/etv-cinema/',
+    directHlsUrl: 'https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8',
+  },
+
+  // --- ETV PLUS (ETV NETWORK) ---
+  'etv plus': {
+    category: 'Entertainment',
+    epg: 'ETV Plus: Premium Comedy Serials, Entertainment Shows & Family Reality',
+    logoColor: '#16a34a',
+    label: 'ETV Plus',
+    logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Plus.png',
+    officialWebsite: 'https://bhoomtv.org/live/etv-plus/',
+    directHlsUrl: 'https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8',
+  },
+  'etv-plus': {
+    category: 'Entertainment',
+    epg: 'ETV Plus: Premium Comedy Serials, Entertainment Shows & Family Reality',
+    logoColor: '#16a34a',
+    label: 'ETV Plus',
+    logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Plus.png',
+    officialWebsite: 'https://bhoomtv.org/live/etv-plus/',
+    directHlsUrl: 'https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8',
+  },
+
+  // --- ETV BEATS (ETV NETWORK) ---
+  'etv beats': {
+    category: 'Music',
+    epg: 'ETV Beats: Non-Stop Tollywood Beats, Party Anthems & Romantic Melodies',
+    logoColor: '#db2777',
+    label: 'ETV Beats',
+    logo: generateLogoUrl('ETV Beats', '#db2777'),
+    officialWebsite: 'https://bhoomtv.org/live/etv-beats/',
+    directHlsUrl: 'https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8',
+  },
+  'etv-beats': {
+    category: 'Music',
+    epg: 'ETV Beats: Non-Stop Tollywood Beats, Party Anthems & Romantic Melodies',
+    logoColor: '#db2777',
+    label: 'ETV Beats',
+    logo: generateLogoUrl('ETV Beats', '#db2777'),
+    officialWebsite: 'https://bhoomtv.org/live/etv-beats/',
+    directHlsUrl: 'https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8',
+  },
+
+  // --- ETV LIFE (ETV NETWORK) ---
+  'etv life': {
+    category: 'News',
+    epg: 'ETV Life: Health, Wellness, Ayurveda, Yoga & Lifestyle Guide',
+    logoColor: '#059669',
+    label: 'ETV Life',
+    logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Life.png',
+    officialWebsite: 'https://bhoomtv.org/live/etv-life/',
+    directHlsUrl: 'https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8',
+  },
+  'etv-life': {
+    category: 'News',
+    epg: 'ETV Life: Health, Wellness, Ayurveda, Yoga & Lifestyle Guide',
+    logoColor: '#059669',
+    label: 'ETV Life',
+    logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Life.png',
+    officialWebsite: 'https://bhoomtv.org/live/etv-life/',
+    directHlsUrl: 'https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8',
+  },
+
+  // --- SANATHAN TV ---
+  'sanathan tv': {
+    category: 'Devotional',
+    epg: 'Sanathan TV: Sanatana Dharma, Vedic Rituals, Temple Festivals & Pravachanam',
+    logoColor: '#ea580c',
+    label: 'Sanathan TV',
+    logo: generateLogoUrl('Sanathan TV', '#c2410c'),
+    officialWebsite: 'https://bhoomtv.org/live/sanathan-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Ogt93GGAfN8',
+  },
+  'sanathan-tv': {
+    category: 'Devotional',
+    epg: 'Sanathan TV: Sanatana Dharma, Vedic Rituals, Temple Festivals & Pravachanam',
+    logoColor: '#ea580c',
+    label: 'Sanathan TV',
+    logo: generateLogoUrl('Sanathan TV', '#c2410c'),
+    officialWebsite: 'https://bhoomtv.org/live/sanathan-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Ogt93GGAfN8',
+  },
+  'sanathan': {
+    category: 'Devotional',
+    epg: 'Sanathan TV: Sanatana Dharma, Vedic Rituals, Temple Festivals & Pravachanam',
+    logoColor: '#ea580c',
+    label: 'Sanathan TV',
+    logo: generateLogoUrl('Sanathan TV', '#c2410c'),
+    officialWebsite: 'https://bhoomtv.org/live/sanathan-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=Ogt93GGAfN8',
+  },
+
+  // --- JOGULAMBA TV ---
+  'jogulamba tv': {
+    category: 'Devotional',
+    epg: 'Jogulamba TV: Sri Jogulamba Temple Live Darshanam, Alampur & Bhakthi Sankeerthanam',
+    logoColor: '#f59e0b',
+    label: 'Jogulamba TV',
+    logo: generateLogoUrl('Jogulamba TV', '#d97706'),
+    officialWebsite: 'https://bhoomtv.org/live/jogulamba-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=xQ7tOaPeww0',
+  },
+  'jogulamba-tv': {
+    category: 'Devotional',
+    epg: 'Jogulamba TV: Sri Jogulamba Temple Live Darshanam, Alampur & Bhakthi Sankeerthanam',
+    logoColor: '#f59e0b',
+    label: 'Jogulamba TV',
+    logo: generateLogoUrl('Jogulamba TV', '#d97706'),
+    officialWebsite: 'https://bhoomtv.org/live/jogulamba-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=xQ7tOaPeww0',
+  },
+  'jogulamba': {
+    category: 'Devotional',
+    epg: 'Jogulamba TV: Sri Jogulamba Temple Live Darshanam, Alampur & Bhakthi Sankeerthanam',
+    logoColor: '#f59e0b',
+    label: 'Jogulamba TV',
+    logo: generateLogoUrl('Jogulamba TV', '#d97706'),
+    officialWebsite: 'https://bhoomtv.org/live/jogulamba-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=xQ7tOaPeww0',
+  },
+
+  // --- SATYA INFOCUS TELUGU ---
+  'satya infocus telugu': {
+    category: 'News',
+    epg: 'Satya Infocus Telugu: Investigative Journalism, Ground Reality & Special Analysis',
+    logoColor: '#2563eb',
+    label: 'Satya Infocus Telugu',
+    logo: generateLogoUrl('Satya Infocus', '#1d4ed8'),
+    officialWebsite: 'https://bhoomtv.org/live/satya-infocus-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=L1LP9UbF188',
+  },
+  'satya-infocus-telugu': {
+    category: 'News',
+    epg: 'Satya Infocus Telugu: Investigative Journalism, Ground Reality & Special Analysis',
+    logoColor: '#2563eb',
+    label: 'Satya Infocus Telugu',
+    logo: generateLogoUrl('Satya Infocus', '#1d4ed8'),
+    officialWebsite: 'https://bhoomtv.org/live/satya-infocus-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=L1LP9UbF188',
+  },
+  'satya infocus': {
+    category: 'News',
+    epg: 'Satya Infocus Telugu: Investigative Journalism, Ground Reality & Special Analysis',
+    logoColor: '#2563eb',
+    label: 'Satya Infocus Telugu',
+    logo: generateLogoUrl('Satya Infocus', '#1d4ed8'),
+    officialWebsite: 'https://bhoomtv.org/live/satya-infocus-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=L1LP9UbF188',
+  },
+
+  // --- CHANAKYA NEWS TELUGU ---
+  'chanakya news telugu': {
+    category: 'News',
+    epg: 'Chanakya News Telugu: Political Debate, Headlines & Live Coverage',
+    logoColor: '#dc2626',
+    label: 'Chanakya News Telugu',
+    logo: generateLogoUrl('Chanakya News', '#b91c1c'),
+    officialWebsite: 'https://bhoomtv.org/live/chanakya-news-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=IBXrCrdBs0w',
+  },
+  'chanakya-news-telugu': {
+    category: 'News',
+    epg: 'Chanakya News Telugu: Political Debate, Headlines & Live Coverage',
+    logoColor: '#dc2626',
+    label: 'Chanakya News Telugu',
+    logo: generateLogoUrl('Chanakya News', '#b91c1c'),
+    officialWebsite: 'https://bhoomtv.org/live/chanakya-news-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=IBXrCrdBs0w',
+  },
+  'chanakya news': {
+    category: 'News',
+    epg: 'Chanakya News Telugu: Political Debate, Headlines & Live Coverage',
+    logoColor: '#dc2626',
+    label: 'Chanakya News Telugu',
+    logo: generateLogoUrl('Chanakya News', '#b91c1c'),
+    officialWebsite: 'https://bhoomtv.org/live/chanakya-news-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=IBXrCrdBs0w',
+  },
+
+  // --- MEDIA TODAY TELUGU ---
+  'media today telugu': {
+    category: 'News',
+    epg: 'Media Today Telugu: Digital News Bulletin, Speed News & Telugu States Updates',
+    logoColor: '#7c3aed',
+    label: 'Media Today Telugu',
+    logo: generateLogoUrl('Media Today', '#6d28d9'),
+    officialWebsite: 'https://bhoomtv.org/live/media-today-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=oZ2UHalUfxM',
+  },
+  'media-today-telugu': {
+    category: 'News',
+    epg: 'Media Today Telugu: Digital News Bulletin, Speed News & Telugu States Updates',
+    logoColor: '#7c3aed',
+    label: 'Media Today Telugu',
+    logo: generateLogoUrl('Media Today', '#6d28d9'),
+    officialWebsite: 'https://bhoomtv.org/live/media-today-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=oZ2UHalUfxM',
+  },
+  'media today': {
+    category: 'News',
+    epg: 'Media Today Telugu: Digital News Bulletin, Speed News & Telugu States Updates',
+    logoColor: '#7c3aed',
+    label: 'Media Today Telugu',
+    logo: generateLogoUrl('Media Today', '#6d28d9'),
+    officialWebsite: 'https://bhoomtv.org/live/media-today-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=oZ2UHalUfxM',
+  },
+
+  // --- JAI BHEEM TV ---
+  'jai bheem tv': {
+    category: 'News',
+    epg: 'Jai Bheem TV: Voice of People, Social Awareness & Cultural Programs',
+    logoColor: '#1d4ed8',
+    label: 'Jai Bheem TV',
+    logo: generateLogoUrl('Jai Bheem TV', '#1e40af'),
+    officialWebsite: 'https://bhoomtv.org/live/jai-bheem-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=-mV6ZqAP87A',
+  },
+  'jai-bheem-tv': {
+    category: 'News',
+    epg: 'Jai Bheem TV: Voice of People, Social Awareness & Cultural Programs',
+    logoColor: '#1d4ed8',
+    label: 'Jai Bheem TV',
+    logo: generateLogoUrl('Jai Bheem TV', '#1e40af'),
+    officialWebsite: 'https://bhoomtv.org/live/jai-bheem-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=-mV6ZqAP87A',
+  },
+  'jai bheem': {
+    category: 'News',
+    epg: 'Jai Bheem TV: Voice of People, Social Awareness & Cultural Programs',
+    logoColor: '#1d4ed8',
+    label: 'Jai Bheem TV',
+    logo: generateLogoUrl('Jai Bheem TV', '#1e40af'),
+    officialWebsite: 'https://bhoomtv.org/live/jai-bheem-tv/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=-mV6ZqAP87A',
   },
 
   // --- GEMINI MUSIC (SUN TV NETWORK TELUGU MUSIC) ---
@@ -1169,7 +1709,7 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Sun Music',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Sun_Music.png',
     officialWebsite: 'https://www.sunnetwork.in/sun-music',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=5rG4n6yWj4g',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=t7G5plbq6oo',
   },
   'sunmusic': {
     category: 'Music',
@@ -1178,7 +1718,130 @@ const CHANNEL_METADATA: Record<string, ChannelMetaInfo> = {
     label: 'Sun Music',
     logo: 'https://jiotvimages.cdn.jio.com/dare_images/images/Sun_Music.png',
     officialWebsite: 'https://www.sunnetwork.in/sun-music',
-    directYoutubeUrl: 'https://www.youtube.com/watch?v=5rG4n6yWj4g',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=t7G5plbq6oo',
+  },
+
+  // --- WOW KIDZ TELUGU (COSMOS-MAYA KIDS) ---
+  'wow kidz telugu': {
+    category: 'Kids',
+    epg: 'Wow Kidz Telugu: Non-Stop Vir The Robot Boy, Chacha Bhatija & Motu Patlu Cartoons',
+    logoColor: '#f59e0b',
+    label: 'Wow Kidz Telugu',
+    logo: 'https://yt3.googleusercontent.com/a-/AOh14GjmTK9uPWtjKp6JJj_Sf0M_N-sj6u3CE2BLSw=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://bhoomtv.me/live/wow-kidz-telugu/',
+    directHlsUrl: 'https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
+  },
+  'wow kidz': {
+    category: 'Kids',
+    epg: 'Wow Kidz Telugu: Non-Stop Vir The Robot Boy, Chacha Bhatija & Motu Patlu Cartoons',
+    logoColor: '#f59e0b',
+    label: 'Wow Kidz Telugu',
+    logo: 'https://yt3.googleusercontent.com/a-/AOh14GjmTK9uPWtjKp6JJj_Sf0M_N-sj6u3CE2BLSw=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://bhoomtv.me/live/wow-kidz-telugu/',
+    directHlsUrl: 'https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
+  },
+  'wow-kidz-telugu': {
+    category: 'Kids',
+    epg: 'Wow Kidz Telugu: Non-Stop Vir The Robot Boy, Chacha Bhatija & Motu Patlu Cartoons',
+    logoColor: '#f59e0b',
+    label: 'Wow Kidz Telugu',
+    logo: 'https://yt3.googleusercontent.com/a-/AOh14GjmTK9uPWtjKp6JJj_Sf0M_N-sj6u3CE2BLSw=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://bhoomtv.me/live/wow-kidz-telugu/',
+    directHlsUrl: 'https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
+  },
+  'wowkidz telugu': {
+    category: 'Kids',
+    epg: 'Wow Kidz Telugu: Non-Stop Vir The Robot Boy, Chacha Bhatija & Motu Patlu Cartoons',
+    logoColor: '#f59e0b',
+    label: 'Wow Kidz Telugu',
+    logo: 'https://yt3.googleusercontent.com/a-/AOh14GjmTK9uPWtjKp6JJj_Sf0M_N-sj6u3CE2BLSw=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://bhoomtv.me/live/wow-kidz-telugu/',
+    directHlsUrl: 'https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
+  },
+  'wowkidz': {
+    category: 'Kids',
+    epg: 'Wow Kidz Telugu: Non-Stop Vir The Robot Boy, Chacha Bhatija & Motu Patlu Cartoons',
+    logoColor: '#f59e0b',
+    label: 'Wow Kidz Telugu',
+    logo: 'https://yt3.googleusercontent.com/a-/AOh14GjmTK9uPWtjKp6JJj_Sf0M_N-sj6u3CE2BLSw=s500-c-k-c0x00ffffff-no-rj',
+    officialWebsite: 'https://bhoomtv.me/live/wow-kidz-telugu/',
+    directHlsUrl: 'https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b',
+  },
+
+  // --- TELEMAX TELUGU ---
+  'telemax telugu': {
+    category: 'Entertainment',
+    epg: 'Telemax Telugu: Daily Serials, Comedy Shows & Telugu Non-Stop Entertainment',
+    logoColor: '#e11d48',
+    label: 'Telemax Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="tmx" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23e11d48"/><stop offset="100%" stop-color="%239333ea"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23tmx)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.15"/><text x="80" y="72" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="22" fill="%23ffffff" text-anchor="middle" letter-spacing="1.5">TELEMAX</text><rect x="40" y="88" width="80" height="22" rx="11" fill="%23fbbf24"/><text x="80" y="103" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="800" font-size="12" fill="%230f172a" text-anchor="middle" letter-spacing="1">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/telemax-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YsqCtfCjhO8',
+  },
+  'telemax': {
+    category: 'Entertainment',
+    epg: 'Telemax Telugu: Daily Serials, Comedy Shows & Telugu Non-Stop Entertainment',
+    logoColor: '#e11d48',
+    label: 'Telemax Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="tmx" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23e11d48"/><stop offset="100%" stop-color="%239333ea"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23tmx)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.15"/><text x="80" y="72" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="22" fill="%23ffffff" text-anchor="middle" letter-spacing="1.5">TELEMAX</text><rect x="40" y="88" width="80" height="22" rx="11" fill="%23fbbf24"/><text x="80" y="103" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="800" font-size="12" fill="%230f172a" text-anchor="middle" letter-spacing="1">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/telemax-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YsqCtfCjhO8',
+  },
+  'telemax-telugu': {
+    category: 'Entertainment',
+    epg: 'Telemax Telugu: Daily Serials, Comedy Shows & Telugu Non-Stop Entertainment',
+    logoColor: '#e11d48',
+    label: 'Telemax Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="tmx" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23e11d48"/><stop offset="100%" stop-color="%239333ea"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23tmx)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.15"/><text x="80" y="72" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="22" fill="%23ffffff" text-anchor="middle" letter-spacing="1.5">TELEMAX</text><rect x="40" y="88" width="80" height="22" rx="11" fill="%23fbbf24"/><text x="80" y="103" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="800" font-size="12" fill="%230f172a" text-anchor="middle" letter-spacing="1">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/telemax-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YsqCtfCjhO8',
+  },
+  'telemaxtelugu': {
+    category: 'Entertainment',
+    epg: 'Telemax Telugu: Daily Serials, Comedy Shows & Telugu Non-Stop Entertainment',
+    logoColor: '#e11d48',
+    label: 'Telemax Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="tmx" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23e11d48"/><stop offset="100%" stop-color="%239333ea"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23tmx)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.15"/><text x="80" y="72" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="22" fill="%23ffffff" text-anchor="middle" letter-spacing="1.5">TELEMAX</text><rect x="40" y="88" width="80" height="22" rx="11" fill="%23fbbf24"/><text x="80" y="103" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="800" font-size="12" fill="%230f172a" text-anchor="middle" letter-spacing="1">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/telemax-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=YsqCtfCjhO8',
+  },
+
+  // --- 2 TELUGU ---
+  '2 telugu': {
+    category: 'Entertainment',
+    epg: '2 Telugu: 24x7 Non-Stop Telugu Entertainment, Superhit Movies & Special Shows',
+    logoColor: '#2563eb',
+    label: '2 Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="twot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%230284c7"/><stop offset="50%" stop-color="%232563eb"/><stop offset="100%" stop-color="%234f46e5"/></linearGradient><linearGradient id="twoGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23fde047"/><stop offset="100%" stop-color="%23f59e0b"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23twot)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.12"/><text x="80" y="80" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="62" fill="url(%23twoGold)" text-anchor="middle">2</text><rect x="36" y="96" width="88" height="24" rx="12" fill="%23ffffff"/><text x="80" y="113" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="12" fill="%231e3a8a" text-anchor="middle" letter-spacing="2">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/2-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=x2YwklAQqLA',
+  },
+  '2-telugu': {
+    category: 'Entertainment',
+    epg: '2 Telugu: 24x7 Non-Stop Telugu Entertainment, Superhit Movies & Special Shows',
+    logoColor: '#2563eb',
+    label: '2 Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="twot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%230284c7"/><stop offset="50%" stop-color="%232563eb"/><stop offset="100%" stop-color="%234f46e5"/></linearGradient><linearGradient id="twoGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23fde047"/><stop offset="100%" stop-color="%23f59e0b"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23twot)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.12"/><text x="80" y="80" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="62" fill="url(%23twoGold)" text-anchor="middle">2</text><rect x="36" y="96" width="88" height="24" rx="12" fill="%23ffffff"/><text x="80" y="113" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="12" fill="%231e3a8a" text-anchor="middle" letter-spacing="2">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/2-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=x2YwklAQqLA',
+  },
+  '2telugu': {
+    category: 'Entertainment',
+    epg: '2 Telugu: 24x7 Non-Stop Telugu Entertainment, Superhit Movies & Special Shows',
+    logoColor: '#2563eb',
+    label: '2 Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="twot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%230284c7"/><stop offset="50%" stop-color="%232563eb"/><stop offset="100%" stop-color="%234f46e5"/></linearGradient><linearGradient id="twoGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23fde047"/><stop offset="100%" stop-color="%23f59e0b"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23twot)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.12"/><text x="80" y="80" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="62" fill="url(%23twoGold)" text-anchor="middle">2</text><rect x="36" y="96" width="88" height="24" rx="12" fill="%23ffffff"/><text x="80" y="113" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="12" fill="%231e3a8a" text-anchor="middle" letter-spacing="2">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/2-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=x2YwklAQqLA',
+  },
+  '2': {
+    category: 'Entertainment',
+    epg: '2 Telugu: 24x7 Non-Stop Telugu Entertainment, Superhit Movies & Special Shows',
+    logoColor: '#2563eb',
+    label: '2 Telugu',
+    logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="twot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%230284c7"/><stop offset="50%" stop-color="%232563eb"/><stop offset="100%" stop-color="%234f46e5"/></linearGradient><linearGradient id="twoGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23fde047"/><stop offset="100%" stop-color="%23f59e0b"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23twot)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.12"/><text x="80" y="80" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="62" fill="url(%23twoGold)" text-anchor="middle">2</text><rect x="36" y="96" width="88" height="24" rx="12" fill="%23ffffff"/><text x="80" y="113" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="12" fill="%231e3a8a" text-anchor="middle" letter-spacing="2">TELUGU</text></svg>',
+    officialWebsite: 'https://bhoomtv.me/live/2-telugu/',
+    directYoutubeUrl: 'https://www.youtube.com/watch?v=x2YwklAQqLA',
   },
 };
 
@@ -1239,7 +1902,7 @@ export function parseNotepadToChannels(rawText: string): Channel[] {
   const lines = rawText.split('\n');
   const channels: Channel[] = [];
   let channelNumber = 1;
-  const seenUrls = new Set<string>();
+  const seenEntries = new Set<string>();
 
   // Check if it's M3U playlist format
   if (rawText.includes('#EXTM3U')) {
@@ -1268,37 +1931,44 @@ export function parseNotepadToChannels(rawText: string): Channel[] {
       continue;
     }
 
-    // Security hardening: validate URL protocol and format
-    if (!urlPart || !isSafeWebUrl(urlPart) || seenUrls.has(urlPart)) {
+    // Sanitize title against script/HTML injection
+    namePart = sanitizeText(namePart) || `Channel ${channelNumber}`;
+
+    // Security hardening: validate URL protocol and deduplicate exact name+URL pairs
+    const entryKey = `${namePart.toLowerCase()}::${urlPart.toLowerCase()}`;
+    if (!urlPart || !isSafeWebUrl(urlPart) || seenEntries.has(entryKey)) {
       continue;
     }
-    seenUrls.add(urlPart);
-
-    // Sanitize title against script/HTML injection
-    namePart = sanitizeText(namePart);
+    seenEntries.add(entryKey);
 
     const lookupKey = namePart.toLowerCase().replace(/[\s_-]+/g, ' ').trim();
     const meta = CHANNEL_METADATA[lookupKey] || findFuzzyMetadata(namePart) || findFuzzyMetadata(urlPart);
 
-    const ytId = extractYouTubeId(urlPart) || (meta?.directYoutubeUrl ? extractYouTubeId(meta.directYoutubeUrl) : null);
     const isDirectHls = urlPart.includes('.m3u8');
+    const directYtId = extractYouTubeId(urlPart);
     const mappedHls = meta?.directHlsUrl;
+    const mappedYtId = meta?.directYoutubeUrl ? extractYouTubeId(meta.directYoutubeUrl) : null;
 
     let streamType: Channel['streamType'] = 'web';
     let streamUrl = urlPart;
     let embedUrl = urlPart;
 
-    if (ytId) {
-      streamType = 'youtube';
-      embedUrl = `https://www.youtube.com/embed/${ytId}?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1`;
-      streamUrl = urlPart.includes('youtube') || urlPart.includes('youtu.be') ? urlPart : (meta?.directYoutubeUrl || urlPart);
-    } else if (isDirectHls) {
+    if (isDirectHls) {
       streamType = 'hls';
       streamUrl = urlPart;
+    } else if (directYtId) {
+      streamType = 'youtube';
+      embedUrl = `https://www.youtube.com/embed/${directYtId}?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1`;
+      streamUrl = urlPart;
     } else if (mappedHls) {
-      // Channel has direct official live stream feed (CDN)
+      // Channel has verified direct HLS live stream feed (CDN)
       streamType = 'hls';
       streamUrl = mappedHls;
+    } else if (mappedYtId && meta?.directYoutubeUrl) {
+      // Channel has verified embeddable YouTube feed
+      streamType = 'youtube';
+      embedUrl = `https://www.youtube.com/embed/${mappedYtId}?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1`;
+      streamUrl = meta.directYoutubeUrl;
     } else {
       streamType = 'web';
       embedUrl = urlPart;
@@ -1307,9 +1977,10 @@ export function parseNotepadToChannels(rawText: string): Channel[] {
     const cleanTitle = meta?.label || formatChannelTitle(namePart);
     const category = meta?.category || guessCategoryFromName(cleanTitle);
     const channelLogo = meta?.logo || generateLogoUrl(cleanTitle, meta?.logoColor || '#1e293b');
+    const activeYtId = directYtId || mappedYtId;
 
     channels.push({
-      id: `ch-${channelNumber}-${ytId || Math.random().toString(36).substring(2, 7)}`,
+      id: `ch-${channelNumber}-${activeYtId || Math.random().toString(36).substring(2, 7)}`,
       number: channelNumber,
       name: cleanTitle,
       originalUrl: urlPart,
@@ -1317,7 +1988,6 @@ export function parseNotepadToChannels(rawText: string): Channel[] {
       streamUrl,
       embedUrl,
       officialWebsite: meta?.officialWebsite,
-      livePortalUrl: meta?.officialWebsite || (streamType === 'web' ? urlPart : undefined),
       category,
       logo: channelLogo,
       logoColor: meta?.logoColor || '#ea580c',
@@ -1339,21 +2009,37 @@ export function findFuzzyMetadata(nameOrUrl: string) {
   if (!nameOrUrl) return null;
   const clean = nameOrUrl.toLowerCase().replace(/[^a-z0-9]/g, '');
   
-  // 1. Check exact or substring key matching
+  // 1. Check exact key matching first
   for (const [key, val] of Object.entries(CHANNEL_METADATA)) {
     const normKey = key.toLowerCase().replace(/[^a-z0-9]/g, '');
-    if (clean === normKey || clean.includes(normKey) || normKey.includes(clean)) {
+    if (clean === normKey) {
       return val;
     }
   }
 
-  // 2. Check matching by official website host or stream URL
-  const lower = nameOrUrl.toLowerCase();
-  for (const val of Object.values(CHANNEL_METADATA)) {
-    if (val.officialWebsite && lower.includes(val.officialWebsite.toLowerCase().replace(/https?:\/\//, '').split('/')[0])) {
+  // 2. Check substring matching
+  for (const [key, val] of Object.entries(CHANNEL_METADATA)) {
+    const normKey = key.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (normKey.length >= 3 && (clean.includes(normKey) || normKey.includes(clean))) {
       return val;
     }
+  }
+
+  // 3. Check matching by official website full path or stream URL
+  const lower = nameOrUrl.toLowerCase();
+  for (const val of Object.values(CHANNEL_METADATA)) {
+    if (val.officialWebsite) {
+      const siteClean = val.officialWebsite.toLowerCase().replace(/^https?:\/\//, '').replace(/\/$/, '');
+      if (lower.includes(siteClean)) {
+        return val;
+      }
+    }
     if (val.directHlsUrl && lower.includes(val.directHlsUrl.toLowerCase())) {
+      return val;
+    }
+  }
+  for (const val of Object.values(CHANNEL_METADATA)) {
+    if (val.officialWebsite && lower.includes(val.officialWebsite.toLowerCase().replace(/^https?:\/\//, '').split('/')[0])) {
       return val;
     }
   }
@@ -1374,87 +2060,71 @@ export function getChannelLogo(channelName: string, color?: string): string {
  * Refresh stored channels with real internet logos if they currently use older SVG monograms or missing logos
  */
 export function refreshChannelLogos(channels: Channel[]): Channel[] {
-  return channels.map(ch => {
-    let updated = { ...ch };
-    const nameLower = (ch.name || '').toLowerCase();
-    const streamUrl = ch.streamUrl || '';
-    const isYuppVeda = nameLower.includes('veda') || nameLower.includes('baveda') || streamUrl.includes('yupptv-veda');
+  const brokenStreamMarkers = [
+    'bhoomtv.org',
+    'bhoomtv.me',
+    'bx-tv.com',
+    'yupptv.com',
+    'd1g35elx8qnif3.cloudfront.net',
+    'mumt03.tangotv.in/Dsly5z3H',
+    'mumt01.tangotv.in/O5aw8Zn3APPRIME',
+    '2mk9qae4rwyb-hls-live.wmncdn.net',
+    'siti-movies/manifest.m3u8',
+    'hathway-telugu/manifest.m3u8',
+    '13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8',
+    'F3G3YxW5g5A',
+    'XmAP0Ps_kPI',
+    'kYJvA5Psh_o',
+    'fXvV0M9p4kE',
+    '132Xv_w_0Zg',
+    '35Uu61pE7aE',
+    '8kY2p8W42u0',
+    '5rG4n6yWj4g',
+    'LSzQR-64gzg',
+    'bj3m27J9bxI',
+    'EEVACQQms3M',
+    '3B1xbIiGejs',
+    'hsNPaF8JlzU',
+  ];
 
-    // Automatically migrate legacy YuppTV links to verified direct TV broadcast links (excluding Yupp Veda)
-    if (!isYuppVeda) {
-      if (nameLower.includes('vissa') && (streamUrl.includes('yupptv') || !streamUrl.includes('tangotv'))) {
+  return channels.map((ch) => {
+    let updated = { ...ch };
+    const streamUrl = ch.streamUrl || '';
+    const meta = findFuzzyMetadata(updated.name) || findFuzzyMetadata(updated.originalUrl);
+
+    const needsStreamUpgrade =
+      updated.streamType === 'web' ||
+      brokenStreamMarkers.some((marker) => streamUrl.includes(marker));
+
+    if (needsStreamUpgrade && meta) {
+      if (meta.directHlsUrl) {
         updated = {
           ...updated,
-          streamUrl: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
-          originalUrl: 'https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8',
           streamType: 'hls',
+          streamUrl: meta.directHlsUrl,
+          embedUrl: meta.directHlsUrl,
+          livePortalUrl: undefined,
         };
-      } else if (nameLower.includes('99tv') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://www.youtube.com/watch?v=4AzR_uMuZfw',
-          originalUrl: 'https://www.youtube.com/watch?v=4AzR_uMuZfw',
-          streamType: 'youtube',
-        };
-      } else if (nameLower.includes('hmtv') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8',
-          originalUrl: 'https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8',
-          streamType: 'hls',
-        };
-      } else if ((nameLower.includes('t news') || nameLower === 'tnews') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://mumbai-edge.smartplaytv.in/TNews/index.m3u8',
-          originalUrl: 'https://mumbai-edge.smartplaytv.in/TNews/index.m3u8',
-          streamType: 'hls',
-        };
-      } else if ((nameLower.includes('inews') || nameLower.includes('i_news') || nameLower.includes('i news')) && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8',
-          originalUrl: 'https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8',
-          streamType: 'hls',
-        };
-      } else if (nameLower.includes('express tv') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://www.youtube.com/watch?v=yVn-GtS2gqQ',
-          originalUrl: 'https://www.youtube.com/watch?v=yVn-GtS2gqQ',
-          streamType: 'youtube',
-        };
-      } else if (nameLower.includes('pmc') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://mumbai-edge.smartplaytv.in/PMC/index.m3u8',
-          originalUrl: 'https://mumbai-edge.smartplaytv.in/PMC/index.m3u8',
-          streamType: 'hls',
-        };
-      } else if (nameLower.includes('studio one') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8',
-          originalUrl: 'https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8',
-          streamType: 'hls',
-        };
-      } else if (nameLower.includes('tana') && streamUrl.includes('yupptv')) {
-        updated = {
-          ...updated,
-          streamUrl: 'https://www.youtube.com/watch?v=EEVACQQms3M',
-          originalUrl: 'https://www.youtube.com/watch?v=EEVACQQms3M',
-          streamType: 'youtube',
-        };
+      } else if (meta.directYoutubeUrl) {
+        const ytId = extractYouTubeId(meta.directYoutubeUrl);
+        if (ytId) {
+          updated = {
+            ...updated,
+            streamType: 'youtube',
+            streamUrl: meta.directYoutubeUrl,
+            embedUrl: `https://www.youtube.com/embed/${ytId}?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1`,
+            livePortalUrl: undefined,
+          };
+        }
       }
     }
-    const meta = findFuzzyMetadata(updated.name) || findFuzzyMetadata(updated.originalUrl);
+
     if (meta?.logo) {
       return {
         ...updated,
         logo: meta.logo,
       };
     }
-    // If channel logo is empty or generic, provide fallback
     if (!updated.logo) {
       return {
         ...updated,
@@ -1478,7 +2148,23 @@ function formatChannelTitle(raw: string): string {
 function guessCategoryFromName(title: string): Exclude<ChannelCategory, 'All' | 'Favorites'> {
   const t = title.toLowerCase();
 
-  // 1. Education channels priority (AP Govt, TS Govt, Open University, SCERT, etc.)
+  // 1. Kids channels priority (Wow Kidz, cartoons, kids entertainment)
+  if (
+    t.includes('kid') ||
+    t.includes('wow') ||
+    t.includes('cartoon') ||
+    t.includes('pogo') ||
+    t.includes('chhota bheem') ||
+    t.includes('sonic') ||
+    t.includes('disney') ||
+    t.includes('nick') ||
+    t.includes('hungama') ||
+    t.includes('kushi')
+  ) {
+    return 'Kids';
+  }
+
+  // 2. Education channels priority (AP Govt, TS Govt, Open University, SCERT, etc.)
   if (
     t.includes('vidya') ||
     t.includes('nipuna') ||
@@ -1533,6 +2219,8 @@ function guessCategoryFromName(title: string): Exclude<ChannelCategory, 'All' | 
     t.includes('hare krishna') ||
     t.includes('krishna') ||
     t.includes('krsna') ||
+    t.includes('sanathan') ||
+    t.includes('jogulamba') ||
     t.includes('subhavaartha')
   ) {
     return 'Devotional';
@@ -1546,29 +2234,14 @@ function guessCategoryFromName(title: string): Exclude<ChannelCategory, 'All' | 
     t.includes('raj') ||
     t.includes('musix') ||
     t.includes('josh') ||
+    t.includes('beats') ||
     t.includes('aditya') ||
     t.includes('lahari')
   ) {
     return 'Music';
   }
 
-  // 5. Movies
-  if (
-    t.includes('movie') ||
-    t.includes('cinema') ||
-    t.includes('tolly') ||
-    t.includes('idream') ||
-    t.includes('shalimar') ||
-    t.includes('siti') ||
-    t.includes('hathway') ||
-    t.includes('talkies') ||
-    t.includes('takies') ||
-    t.includes('classic')
-  ) {
-    return 'Movies';
-  }
-
-  // 6. News channels
+  // 5. News channels
   if (
     t.includes('news') ||
     t.includes('tv9') ||
@@ -1582,9 +2255,34 @@ function guessCategoryFromName(title: string): Exclude<ChannelCategory, 'All' | 
     t.includes('hmtv') ||
     t.includes('swatantra') ||
     t.includes('brk') ||
-    t.includes('99tv')
+    t.includes('99tv') ||
+    t.includes('satya') ||
+    t.includes('infocus') ||
+    t.includes('chanakya') ||
+    t.includes('media today') ||
+    t.includes('jai bheem') ||
+    t.includes('etv life') ||
+    t.includes('ktv news')
   ) {
     return 'News';
+  }
+
+  // 6. Movies
+  if (
+    t.includes('movie') ||
+    t.includes('cinema') ||
+    t.includes('tolly') ||
+    t.includes('superfine') ||
+    t.includes('idream') ||
+    t.includes('shalimar') ||
+    t.includes('siti') ||
+    t.includes('hathway') ||
+    t.includes('talkies') ||
+    t.includes('takies') ||
+    t.includes('classic') ||
+    (t.includes('ktv') && !t.includes('comedy'))
+  ) {
+    return 'Movies';
   }
 
   return 'Entertainment';
@@ -1611,9 +2309,9 @@ export function generateLogoUrl(name: string, color: string): string {
 export function parseM3UPlaylist(m3uText: string): Channel[] {
   const lines = m3uText.split('\n');
   const channels: Channel[] = [];
+  const seenEntries = new Set<string>();
   let currentTitle = 'Telugu Live';
   let currentLogo = '';
-  let currentGroup = 'Entertainment';
   let count = 1;
 
   for (let i = 0; i < lines.length; i++) {
@@ -1624,34 +2322,43 @@ export function parseM3UPlaylist(m3uText: string): Channel[] {
         currentTitle = line.substring(commaIdx + 1).trim();
       }
       const logoMatch = line.match(/tvg-logo="([^"]+)"/);
-      if (logoMatch) currentLogo = logoMatch[1];
-      const groupMatch = line.match(/group-title="([^"]+)"/);
-      if (groupMatch) currentGroup = groupMatch[1];
+      currentLogo = logoMatch ? logoMatch[1] : '';
     } else if (line.startsWith('http')) {
       if (!isSafeWebUrl(line)) continue;
       const safeTitle = sanitizeText(currentTitle) || 'Telugu Live';
+      const entryKey = `${safeTitle.toLowerCase()}::${line.toLowerCase()}`;
+      if (seenEntries.has(entryKey)) continue;
+      seenEntries.add(entryKey);
+
+      const meta = findFuzzyMetadata(safeTitle) || findFuzzyMetadata(line);
       const isYt = extractYouTubeId(line);
       const isHls = line.includes('.m3u8');
       const streamType = isYt ? 'youtube' : (isHls ? 'hls' : 'web');
-      const category = guessCategoryFromName(safeTitle);
+      const category = meta?.category || guessCategoryFromName(safeTitle);
+      const logoUrl = isSafeWebUrl(currentLogo)
+        ? currentLogo
+        : (meta?.logo || generateLogoUrl(safeTitle, meta?.logoColor || '#2563eb'));
 
       channels.push({
-        id: `m3u-${count}`,
+        id: `m3u-${count}-${safeTitle.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12) || 'ch'}`,
         number: count,
-        name: safeTitle,
+        name: meta?.label || safeTitle,
         originalUrl: line,
         streamType,
         streamUrl: line,
-        embedUrl: isYt ? `https://www.youtube-nocookie.com/embed/${isYt}?autoplay=1` : line,
+        embedUrl: isYt ? `https://www.youtube.com/embed/${isYt}?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1` : line,
+        officialWebsite: meta?.officialWebsite,
         category,
-        logo: isSafeWebUrl(currentLogo) ? currentLogo : generateLogoUrl(safeTitle, '#2563eb'),
+        logo: logoUrl,
+        logoColor: meta?.logoColor || '#2563eb',
         quality: 'HD',
         isFavorite: count <= 5,
         language: 'Telugu',
-        epgCurrent: `${safeTitle} Live Broadcast`,
+        epgCurrent: meta?.epg || `${safeTitle} Live Broadcast`,
         epgNext: `${safeTitle} Telugu TV Program`,
       });
       count++;
+      currentLogo = '';
     }
   }
 

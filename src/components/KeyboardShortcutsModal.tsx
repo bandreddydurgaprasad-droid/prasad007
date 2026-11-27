@@ -16,9 +16,11 @@ export const KeyboardShortcutsModal: React.FC<KeyboardShortcutsModalProps> = ({ 
     { key: '0 - 9', desc: 'Direct channel number jump (e.g., 10 for TV9, 05 for NTV)' },
     { key: 'PgUp / PgDn', desc: 'Previous channel (CH-) / Next channel (CH+)' },
     { key: 'Q', desc: 'Recall / Jump to last watched channel' },
-    { key: 'F', desc: 'Add / remove current channel from Favorites' },
+    { key: 'A', desc: 'Auto Fullscreen Size / Cycle aspect ratio (Auto-Fit, Fill 100%, Stretch, 16:9, 4:3)' },
+    { key: 'F', desc: 'Toggle Fullscreen / Toggle Favorite channel' },
     { key: 'M', desc: 'Mute / unmute audio' },
     { key: 'R', desc: 'Toggle virtual Android TV remote controller' },
+    { key: 'Y', desc: 'Open YouTube Data API Live Channels Explorer' },
     { key: 'Esc / Backspace', desc: 'Back to channel list / Exit player / Close modal' },
     { key: '?', desc: 'Open this keyboard shortcuts guide' },
   ];

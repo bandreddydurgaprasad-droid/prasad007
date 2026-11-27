@@ -4,6 +4,7 @@ export type ChannelCategory =
   | 'All'
   | 'News'
   | 'Cable TV'
+  | 'Kids'
   | 'Education'
   | 'Entertainment'
   | 'Devotional'
@@ -54,6 +55,8 @@ export interface Movie {
 export type ActiveScreen = 'channels' | 'movies' | 'favorites' | 'notepad' | 'settings' | 'guide' | 'testing';
 
 export type ChannelSortOption = 'Default' | 'Alphabetical' | 'Number-based';
+
+export type ScreenSizeMode = 'auto' | 'fill' | 'stretch' | '16:9' | '4:3';
 
 export interface RemoteKeyFeedback {
   key: string;

@@ -4,7 +4,7 @@
  */
 
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
-import { Channel, Movie, ActiveScreen, ChannelCategory, ChannelSortOption } from './types';
+import { Channel, Movie, ActiveScreen, ChannelCategory, ChannelSortOption, ScreenSizeMode } from './types';
 import { RAW_NOTEPAD_DEFAULT, parseNotepadToChannels, refreshChannelLogos } from './data/defaultChannels';
 import { DEFAULT_MOVIES } from './data/defaultMovies';
 import { TVNavbar } from './components/TVNavbar';
@@ -18,6 +18,7 @@ import { NotepadConfig } from './components/NotepadConfig';
 import { EPGGuide } from './components/EPGGuide';
 import { TVSettings } from './components/TVSettings';
 import { TVTestingAndExport } from './components/TVTestingAndExport';
+import { YouTubeLiveModal } from './components/YouTubeLiveModal';
 import { OfflineIndicator } from './components/OfflineIndicator';
 import { soundEffects } from './utils/sound';
 import { Tv, Star, Radio } from 'lucide-react';
@@ -29,47 +30,98 @@ const STORAGE_KEY_SOUND = 'telugu_tv_sound_v1';
 const STORAGE_KEY_DENSITY = 'telugu_tv_density_v1';
 const STORAGE_KEY_SORT = 'telugu_tv_channel_sort';
 const STORAGE_KEY_RECENT = 'telugu_tv_recent_v2';
+const STORAGE_KEY_AUTO_FULLSCREEN = 'telugu_tv_auto_fullscreen_v1';
+const STORAGE_KEY_SCREEN_SIZE = 'telugu_tv_screen_size_mode_v1';
 
 export default function App() {
   // State: Notepad & Channels
   const [notepadText, setNotepadText] = useState<string>(() => {
     const saved = localStorage.getItem(STORAGE_KEY_NOTEPAD);
-    const hasDeprecatedYupp = saved && (
-      saved.includes('yupptv.com/channels/vissa-tv') ||
-      saved.includes('yupptv.com/channels/99-tv') ||
-      saved.includes('yupptv.com/channels/hmtv') ||
-      saved.includes('yupptv.com/channels/t-news') ||
-      saved.includes('yupptv.com/channels/inews') ||
-      saved.includes('yupptv.com/channels/express-tv') ||
-      saved.includes('yupptv.com/channels/pmc') ||
-      saved.includes('yupptv.com/channels/studio-one') ||
-      saved.includes('yupptv.com/channels/tana')
-    );
-    if (
-      !saved ||
-      saved.includes('pishow.tv') ||
-      hasDeprecatedYupp ||
-      !saved.includes('d3qs3d2rkhfqrt') ||
-      !saved.includes('BHAKTHI') ||
-      !saved.includes('HINDHUDHARMAM') ||
-      !saved.includes('TCN') ||
-      !saved.includes('CVR HEALTH') ||
-      !saved.includes('T-SAT VIDYA') ||
-      !saved.includes('NAAPTOL') ||
-      !saved.includes('VISSA') ||
-      !saved.includes('HARE KRSNA') ||
-      !saved.includes('MANA TV') ||
-      !saved.includes('SITI') ||
-      !saved.includes('HATHWAY') ||
-      !saved.includes('LOCAL TALKIES') ||
-      !saved.includes('CLASSIC MOVIES') ||
-      !saved.includes('GEMINI MUSIC') ||
-      !saved.includes('SUN MUSIC')
-    ) {
+    const deprecatedMarkers = [
+      'bhoomtv.org',
+      'bhoomtv.me',
+      'bx-tv.com',
+      'yupptv.com/channels/',
+      'd1g35elx8qnif3.cloudfront.net',
+      'mumt03.tangotv.in/Dsly5z3H',
+      'mumt01.tangotv.in/O5aw8Zn3APPRIME',
+      '2mk9qae4rwyb-hls-live.wmncdn.net',
+      'siti-movies/manifest.m3u8',
+      'hathway-telugu/manifest.m3u8',
+      '13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8',
+      'http://cdn.pishow.tv',
+      'F3G3YxW5g5A',
+      'XmAP0Ps_kPI',
+      'kYJvA5Psh_o',
+      'fXvV0M9p4kE',
+      '132Xv_w_0Zg',
+      '35Uu61pE7aE',
+      '8kY2p8W42u0',
+      '5rG4n6yWj4g',
+      'LSzQR-64gzg',
+      'bj3m27J9bxI',
+      'EEVACQQms3M',
+      '3B1xbIiGejs',
+      'hsNPaF8JlzU',
+    ];
+
+    const hasDeprecatedUrls = Boolean(saved && deprecatedMarkers.some((m) => saved.includes(m)));
+
+    if (!saved) {
       localStorage.setItem(STORAGE_KEY_NOTEPAD, RAW_NOTEPAD_DEFAULT);
       return RAW_NOTEPAD_DEFAULT;
     }
-    return saved;
+
+    const defaultMap = new Map<string, string>();
+    for (const rawLine of RAW_NOTEPAD_DEFAULT.split('\n')) {
+      const line = rawLine.trim();
+      if (!line || !line.includes(':')) continue;
+      const idx = line.indexOf(':');
+      const name = line.slice(0, idx).trim();
+      const url = line.slice(idx + 1).trim();
+      if (name && url) {
+        defaultMap.set(name.toUpperCase().replace(/[^A-Z0-9]/g, ''), url);
+      }
+    }
+
+    let nextText = saved.includes('KTV NEW MOVIES:') ? saved.replace('KTV NEW MOVIES:', 'K TV:') : saved;
+
+    if (hasDeprecatedUrls) {
+      nextText = nextText
+        .split('\n')
+        .map((rawLine) => {
+          const trimmed = rawLine.trim();
+          if (!trimmed || !trimmed.includes(':')) return rawLine;
+          const idx = trimmed.indexOf(':');
+          const namePart = trimmed.slice(0, idx).trim();
+          const urlPart = trimmed.slice(idx + 1).trim();
+          const normKey = namePart.toUpperCase().replace(/[^A-Z0-9]/g, '');
+          const upgradedUrl = defaultMap.get(normKey);
+          if (upgradedUrl && deprecatedMarkers.some((m) => urlPart.includes(m))) {
+            return `${namePart}:${upgradedUrl}`;
+          }
+          return rawLine;
+        })
+        .join('\n');
+    }
+
+    // Ensure key channels exist while keeping any custom user additions
+    const upper = nextText.toUpperCase();
+    const requiredAdditions: Array<[string, string]> = [
+      ['WOW KIDZ', `WOW KIDZ TELUGU:${defaultMap.get('WOWKIDZTELUGU') || ''}`],
+      ['TELEMAX', `TELEMAX TELUGU:${defaultMap.get('TELEMAXTELUGU') || ''}`],
+      ['2 TELUGU', `2 TELUGU:${defaultMap.get('2TELUGU') || ''}`],
+    ];
+    for (const [marker, fullLine] of requiredAdditions) {
+      if (!upper.includes(marker) && !fullLine.endsWith(':')) {
+        nextText = `${nextText.trim()}\n${fullLine}`;
+      }
+    }
+
+    if (nextText !== saved) {
+      localStorage.setItem(STORAGE_KEY_NOTEPAD, nextText);
+    }
+    return nextText;
   });
 
   const [channels, setChannels] = useState<Channel[]>(() => {
@@ -78,42 +130,82 @@ export default function App() {
       try {
         const parsed: Channel[] = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          const hasBrokenPishow = parsed.some(c => c.streamUrl?.includes('pishow.tv'));
-          const hasBhakthi = parsed.some(c => c.name.toLowerCase().includes('bhakthi') || c.name.toLowerCase().includes('bakthi'));
-          const hasHinduDharmam = parsed.some(c => c.name.toLowerCase().includes('dharmam') || c.name.toLowerCase().includes('darmam'));
-          const hasTcn = parsed.some(c => c.name.toLowerCase().includes('tcn'));
-          const hasCvr = parsed.some(c => c.name.toLowerCase().includes('cvr'));
-          const hasTsat = parsed.some(c => c.name.toLowerCase().includes('vidya') || c.name.toLowerCase().includes('nipuna') || c.name.toLowerCase().includes('tsat'));
-          const hasNaaptol = parsed.some(c => c.name.toLowerCase().includes('naaptol'));
-          const hasVissa = parsed.some(c => c.name.toLowerCase().includes('vissa'));
-          const hasHareKrsna = parsed.some(c => c.name.toLowerCase().includes('krsna') || c.name.toLowerCase().includes('krishna'));
-          const hasMana = parsed.some(c => c.name.toLowerCase().includes('mana') || c.name.toLowerCase().includes('ap prime'));
-          const hasSiti = parsed.some(c => c.name.toLowerCase().includes('siti'));
-          const hasHathway = parsed.some(c => c.name.toLowerCase().includes('hathway'));
-          const hasLocalTalkies = parsed.some(c => c.name.toLowerCase().includes('talkies') || c.name.toLowerCase().includes('takies'));
-          const hasClassicMovies = parsed.some(c => c.name.toLowerCase().includes('classic'));
-          const hasGeminiMusic = parsed.some(c => c.name.toLowerCase().includes('gemini music') || c.name.toLowerCase().includes('gemini'));
-          const hasSunMusic = parsed.some(c => c.name.toLowerCase().includes('sun music'));
+          const hasLegacyHttpPishow = parsed.some((c) => c.streamUrl?.includes('http://cdn.pishow.tv'));
+          const hasBhakthi = parsed.some((c) => c.name.toLowerCase().includes('bhakthi') || c.name.toLowerCase().includes('bakthi'));
+          const hasKtv = parsed.some((c) => c.name.toLowerCase().includes('ktv') || c.originalUrl.includes('ktv') || c.originalUrl.includes('bhoomtv'));
+          const hasWowKidz = parsed.some((c) => c.name.toLowerCase().includes('wow kidz') || c.originalUrl.includes('wow-kidz') || c.originalUrl.includes('wowkidz'));
+          const hasTelemax = parsed.some((c) => c.name.toLowerCase().includes('telemax') || c.originalUrl.includes('telemax'));
+          const hasTwoTelugu = parsed.some((c) => c.name.toLowerCase().includes('2 telugu') || c.name.toLowerCase() === '2' || c.originalUrl.includes('2-telugu'));
 
-          if (
-            !hasBrokenPishow &&
-            hasBhakthi &&
-            hasHinduDharmam &&
-            hasTcn &&
-            hasCvr &&
-            hasTsat &&
-            hasNaaptol &&
-            hasVissa &&
-            hasHareKrsna &&
-            hasMana &&
-            hasSiti &&
-            hasHathway &&
-            hasLocalTalkies &&
-            hasClassicMovies &&
-            hasGeminiMusic &&
-            hasSunMusic
-          ) {
+          if (!hasLegacyHttpPishow && hasBhakthi && hasKtv && parsed.length >= 20) {
             const upgraded = refreshChannelLogos(parsed);
+            if (!hasWowKidz) {
+              const wowHls =
+                'https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b';
+              upgraded.push({
+                id: `ch-${upgraded.length + 1}-wow-kidz`,
+                number: upgraded.length + 1,
+                name: 'Wow Kidz Telugu',
+                originalUrl: wowHls,
+                streamType: 'hls',
+                streamUrl: wowHls,
+                embedUrl: wowHls,
+                officialWebsite: 'https://bhoomtv.me/live/wow-kidz-telugu/',
+                category: 'Kids',
+                logo: 'https://yt3.googleusercontent.com/a-/AOh14GjmTK9uPWtjKp6JJj_Sf0M_N-sj6u3CE2BLSw=s500-c-k-c0x00ffffff-no-rj',
+                logoColor: '#f59e0b',
+                quality: 'HD',
+                isFavorite: false,
+                language: 'Telugu',
+                epgCurrent: 'Wow Kidz Telugu: Non-Stop Vir The Robot Boy, Chacha Bhatija & Motu Patlu Cartoons',
+                epgNext: 'Wow Kidz Telugu: Non-Stop Cartoon Adventures in Telugu',
+                description: 'Official 24x7 Kids cartoon live transmission featuring popular animated adventures in Telugu.',
+              });
+            }
+            if (!hasTelemax) {
+              const telemaxYt = 'https://www.youtube.com/watch?v=YsqCtfCjhO8';
+              upgraded.push({
+                id: `ch-${upgraded.length + 1}-telemax`,
+                number: upgraded.length + 1,
+                name: 'Telemax Telugu',
+                originalUrl: telemaxYt,
+                streamType: 'youtube',
+                streamUrl: telemaxYt,
+                embedUrl: 'https://www.youtube.com/embed/YsqCtfCjhO8?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1',
+                officialWebsite: 'https://bhoomtv.me/live/telemax-telugu/',
+                category: 'Entertainment',
+                logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="tmx" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23e11d48"/><stop offset="100%" stop-color="%239333ea"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23tmx)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.15"/><text x="80" y="72" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="22" fill="%23ffffff" text-anchor="middle" letter-spacing="1.5">TELEMAX</text><rect x="40" y="88" width="80" height="22" rx="11" fill="%23fbbf24"/><text x="80" y="103" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="800" font-size="12" fill="%230f172a" text-anchor="middle" letter-spacing="1">TELUGU</text></svg>',
+                logoColor: '#e11d48',
+                quality: 'HD',
+                isFavorite: false,
+                language: 'Telugu',
+                epgCurrent: 'Telemax Telugu: Daily Serials, Comedy Shows & Telugu Non-Stop Entertainment',
+                epgNext: 'Telemax Telugu: Prime Time Family Drama & Specials',
+                description: 'Official 24x7 Telugu general entertainment television broadcast featuring popular daily serials, cultural comedy shows and specials.',
+              });
+            }
+            if (!hasTwoTelugu) {
+              const twoTeluguYt = 'https://www.youtube.com/watch?v=x2YwklAQqLA';
+              upgraded.push({
+                id: `ch-${upgraded.length + 1}-2-telugu`,
+                number: upgraded.length + 1,
+                name: '2 Telugu',
+                originalUrl: twoTeluguYt,
+                streamType: 'youtube',
+                streamUrl: twoTeluguYt,
+                embedUrl: 'https://www.youtube.com/embed/x2YwklAQqLA?autoplay=1&mute=0&rel=0&modestbranding=1&enablejsapi=1&playsinline=1',
+                officialWebsite: 'https://bhoomtv.me/live/2-telugu/',
+                category: 'Entertainment',
+                logo: 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><linearGradient id="twot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%230284c7"/><stop offset="50%" stop-color="%232563eb"/><stop offset="100%" stop-color="%234f46e5"/></linearGradient><linearGradient id="twoGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="%23fde047"/><stop offset="100%" stop-color="%23f59e0b"/></linearGradient></defs><rect width="160" height="160" rx="32" fill="url(%23twot)"/><circle cx="80" cy="80" r="58" fill="white" fill-opacity="0.12"/><text x="80" y="80" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="62" fill="url(%23twoGold)" text-anchor="middle">2</text><rect x="36" y="96" width="88" height="24" rx="12" fill="%23ffffff"/><text x="80" y="113" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-weight="900" font-size="12" fill="%231e3a8a" text-anchor="middle" letter-spacing="2">TELUGU</text></svg>',
+                logoColor: '#2563eb',
+                quality: 'HD',
+                isFavorite: false,
+                language: 'Telugu',
+                epgCurrent: '2 Telugu: 24x7 Non-Stop Telugu Entertainment, Superhit Movies & Special Shows',
+                epgNext: '2 Telugu: Prime Entertainment & Telugu Feature Shows',
+                description: 'Official 24x7 Telugu live streaming television channel featuring regional entertainment, movies, and cultural programming.',
+              });
+            }
             localStorage.setItem(STORAGE_KEY_CHANNELS, JSON.stringify(upgraded));
             return upgraded;
           }
@@ -184,6 +276,7 @@ export default function App() {
   const [isPlayerMinimized, setIsPlayerMinimized] = useState<boolean>(false);
   const [previousChannel, setPreviousChannel] = useState<Channel | null>(null);
   const [isShortcutsOpen, setIsShortcutsOpen] = useState<boolean>(false);
+  const [isYouTubeLiveModalOpen, setIsYouTubeLiveModalOpen] = useState<boolean>(false);
   const [recentChannelIds, setRecentChannelIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY_RECENT);
@@ -193,6 +286,39 @@ export default function App() {
     }
   });
 
+  // Auto-Fullscreen and Screen Sizing Mode State
+  const [autoFullscreen, setAutoFullscreen] = useState<boolean>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY_AUTO_FULLSCREEN);
+      return saved !== null ? JSON.parse(saved) : true;
+    } catch {
+      return true;
+    }
+  });
+
+  const [screenSizeMode, setScreenSizeMode] = useState<ScreenSizeMode>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY_SCREEN_SIZE);
+      return (saved as ScreenSizeMode) || 'auto';
+    } catch {
+      return 'auto';
+    }
+  });
+
+  const handleToggleAutoFullscreen = (enabled: boolean) => {
+    setAutoFullscreen(enabled);
+    try {
+      localStorage.setItem(STORAGE_KEY_AUTO_FULLSCREEN, JSON.stringify(enabled));
+    } catch {}
+  };
+
+  const handleSetScreenSizeMode = (mode: ScreenSizeMode) => {
+    setScreenSizeMode(mode);
+    try {
+      localStorage.setItem(STORAGE_KEY_SCREEN_SIZE, mode);
+    } catch {}
+  };
+
   // Direct Number Tuning State
   const [digitBuffer, setDigitBuffer] = useState<string>('');
   const [tuningBanner, setTuningBanner] = useState<{ number: number; name?: string } | null>(null);
@@ -201,6 +327,11 @@ export default function App() {
   const [focusedZone, setFocusedZone] = useState<'categories' | 'channels'>('channels');
   const [focusedChannelIndex, setFocusedChannelIndex] = useState(0);
   const [focusedMovieIndex, setFocusedMovieIndex] = useState(0);
+
+  // Reset D-pad channel focus when filters or sort change
+  useEffect(() => {
+    setFocusedChannelIndex(0);
+  }, [selectedCategory, searchQuery, channelSort]);
 
   // Sync sound utility
   useEffect(() => {
@@ -290,6 +421,13 @@ export default function App() {
       setActivePlayerItem({ item: channel, type: 'channel' });
       setIsPlayerMinimized(false);
 
+      // Attempt immediate hardware fullscreen entry if autoFullscreen is enabled
+      if (autoFullscreen && !document.fullscreenElement) {
+        try {
+          document.documentElement.requestFullscreen?.().catch(() => {});
+        } catch {}
+      }
+
       // Persist to recent channels
       setRecentChannelIds((prev) => {
         const next = [channel.id, ...prev.filter((id) => id !== channel.id)].slice(0, 8);
@@ -299,7 +437,47 @@ export default function App() {
         return next;
       });
     },
-    [activePlayerItem]
+    [activePlayerItem, autoFullscreen]
+  );
+
+  // Add dynamic YouTube live channel to channel list
+  const handleAddYouTubeChannel = useCallback((newChannel: Channel) => {
+    setChannels((prev) => {
+      const exists = prev.some((c) => c.id === newChannel.id || c.streamUrl === newChannel.streamUrl);
+      if (exists) return prev;
+      const next = [...prev, newChannel];
+      try {
+        localStorage.setItem(STORAGE_KEY_CHANNELS, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  }, []);
+
+  // Persist resolved in-app stream URL for a channel when auto-recovered
+  const handleStreamResolved = useCallback(
+    (
+      channelId: string,
+      resolved: { streamType: Channel['streamType']; streamUrl: string; embedUrl?: string }
+    ) => {
+      setChannels((prev) => {
+        const next = prev.map((ch) =>
+          ch.id === channelId
+            ? {
+                ...ch,
+                streamType: resolved.streamType,
+                streamUrl: resolved.streamUrl,
+                embedUrl: resolved.embedUrl || resolved.streamUrl,
+                livePortalUrl: undefined,
+              }
+            : ch
+        );
+        try {
+          localStorage.setItem(STORAGE_KEY_CHANNELS, JSON.stringify(next));
+        } catch {}
+        return next;
+      });
+    },
+    []
   );
 
   // Channel Recall (Previous Channel Zap)
@@ -363,21 +541,25 @@ export default function App() {
     [digitBuffer, tuneToChannelNumber]
   );
 
-  // Channel Next / Prev surf
+  // Channel Next / Prev surf (skips hidden channels)
   const handleNextChannel = useCallback(() => {
     if (!activePlayerItem || activePlayerItem.type !== 'channel') return;
+    const visibleChannels = channels.filter((c) => !c.isHidden);
+    if (visibleChannels.length === 0) return;
     const currentCh = activePlayerItem.item as Channel;
-    const idx = channels.findIndex((c) => c.id === currentCh.id);
-    const nextIdx = (idx + 1) % channels.length;
-    handleSelectChannel(channels[nextIdx]);
+    const idx = visibleChannels.findIndex((c) => c.id === currentCh.id);
+    const nextIdx = idx === -1 ? 0 : (idx + 1) % visibleChannels.length;
+    handleSelectChannel(visibleChannels[nextIdx]);
   }, [activePlayerItem, channels, handleSelectChannel]);
 
   const handlePrevChannel = useCallback(() => {
     if (!activePlayerItem || activePlayerItem.type !== 'channel') return;
+    const visibleChannels = channels.filter((c) => !c.isHidden);
+    if (visibleChannels.length === 0) return;
     const currentCh = activePlayerItem.item as Channel;
-    const idx = channels.findIndex((c) => c.id === currentCh.id);
-    const prevIdx = (idx - 1 + channels.length) % channels.length;
-    handleSelectChannel(channels[prevIdx]);
+    const idx = visibleChannels.findIndex((c) => c.id === currentCh.id);
+    const prevIdx = idx === -1 ? 0 : (idx - 1 + visibleChannels.length) % visibleChannels.length;
+    handleSelectChannel(visibleChannels[prevIdx]);
   }, [activePlayerItem, channels, handleSelectChannel]);
 
   // Spatial D-pad Navigation Handler
@@ -386,6 +568,36 @@ export default function App() {
       soundEffects.playNavTick();
 
       if (activeScreen === 'channels') {
+        const categoryOrder: ChannelCategory[] = [
+          'All',
+          'News',
+          'Cable TV',
+          'Kids',
+          'Music',
+          'Devotional',
+          'Education',
+          'Entertainment',
+          'Movies',
+          'Favorites',
+        ];
+
+        if (focusedZone === 'categories') {
+          if (direction === 'down') {
+            setFocusedZone('channels');
+            return;
+          }
+          if (direction === 'left' || direction === 'right') {
+            const idx = categoryOrder.indexOf(selectedCategory);
+            const nextIdx =
+              direction === 'right'
+                ? Math.min(categoryOrder.length - 1, idx + 1)
+                : Math.max(0, idx - 1);
+            setSelectedCategory(categoryOrder[nextIdx]);
+            return;
+          }
+          return;
+        }
+
         const w = typeof window !== 'undefined' ? window.innerWidth : 1200;
         let columns = 6;
         if (gridDensity === 'detailed') {
@@ -401,18 +613,14 @@ export default function App() {
             setFocusedChannelIndex((prev) => Math.max(0, prev - columns));
           }
         } else if (direction === 'down') {
-          if (focusedZone === 'categories') {
-            setFocusedZone('channels');
-          } else {
-            setFocusedChannelIndex((prev) =>
-              Math.min(filteredChannels.length - 1, prev + columns)
-            );
-          }
+          setFocusedChannelIndex((prev) =>
+            Math.min(Math.max(0, filteredChannels.length - 1), prev + columns)
+          );
         } else if (direction === 'left') {
           setFocusedChannelIndex((prev) => Math.max(0, prev - 1));
         } else if (direction === 'right') {
           setFocusedChannelIndex((prev) =>
-            Math.min(filteredChannels.length - 1, prev + 1)
+            Math.min(Math.max(0, filteredChannels.length - 1), prev + 1)
           );
         }
       } else if (activeScreen === 'movies') {
@@ -427,7 +635,7 @@ export default function App() {
         }
       }
     },
-    [activeScreen, focusedChannelIndex, focusedMovieIndex, focusedZone, filteredChannels.length, movies.length, gridDensity]
+    [activeScreen, focusedChannelIndex, focusedMovieIndex, focusedZone, filteredChannels.length, movies.length, gridDensity, selectedCategory]
   );
 
   // D-pad Select (OK)
@@ -528,6 +736,22 @@ export default function App() {
           e.preventDefault();
           setIsRemoteOpen((prev) => !prev);
           break;
+        case 'y':
+        case 'Y':
+          e.preventDefault();
+          soundEffects.playSelectChime();
+          setIsYouTubeLiveModalOpen((prev) => !prev);
+          break;
+        case 'a':
+        case 'A':
+          if (!activePlayerItem) {
+            e.preventDefault();
+            soundEffects.playNavTick();
+            const modes: ScreenSizeMode[] = ['auto', 'fill', 'stretch', '16:9', '4:3'];
+            const nextIndex = (modes.indexOf(screenSizeMode) + 1) % modes.length;
+            handleSetScreenSizeMode(modes[nextIndex]);
+          }
+          break;
         case 'f':
         case 'F':
           e.preventDefault();
@@ -579,6 +803,10 @@ export default function App() {
         isRemoteOpen={isRemoteOpen}
         onToggleRemote={() => setIsRemoteOpen(!isRemoteOpen)}
         onOpenShortcuts={() => setIsShortcutsOpen(true)}
+        onOpenYouTubeLive={() => {
+          soundEffects.playSelectChime();
+          setIsYouTubeLiveModalOpen(true);
+        }}
         focusedIndex={0}
       />
 
@@ -604,11 +832,13 @@ export default function App() {
         {activeScreen === 'channels' && (
           <ChannelGrid
             channels={filteredChannels}
+            allChannels={channels}
             recentChannels={recentChannels}
             selectedCategory={selectedCategory}
             onSelectCategory={(cat) => {
               soundEffects.playNavTick();
               setSelectedCategory(cat);
+              setFocusedZone('channels');
             }}
             onSelectChannel={(ch) => {
               soundEffects.playSelectChime();
@@ -619,6 +849,14 @@ export default function App() {
             focusedZone={focusedZone}
             density={gridDensity}
             onChangeDensity={handleSetGridDensity}
+            sortOption={channelSort}
+            onChangeSort={handleSetChannelSort}
+            searchQuery={searchQuery}
+            onSearchChange={setSearchQuery}
+            onResetFilters={() => {
+              setSelectedCategory('All');
+              setSearchQuery('');
+            }}
           />
         )}
 
@@ -657,10 +895,10 @@ export default function App() {
             <div className="space-y-3">
               <h3 className="text-sm font-bold text-white flex items-center gap-2 font-mono uppercase">
                 <Tv className="w-4 h-4 text-orange-400" />
-                <span>Favorite Live TV Channels ({channels.filter((c) => c.isFavorite).length})</span>
+                <span>Favorite Live TV Channels ({channels.filter((c) => c.isFavorite && !c.isHidden).length})</span>
               </h3>
               <ChannelGrid
-                channels={channels.filter((c) => c.isFavorite)}
+                channels={channels.filter((c) => c.isFavorite && !c.isHidden)}
                 selectedCategory="All"
                 onSelectCategory={() => {}}
                 onSelectChannel={(ch) => {
@@ -672,6 +910,7 @@ export default function App() {
                 focusedZone="channels"
                 density={gridDensity}
                 onChangeDensity={handleSetGridDensity}
+                hideCategoryBar={true}
               />
             </div>
           </div>
@@ -703,9 +942,17 @@ export default function App() {
           <TVSettings
             soundEnabled={soundEnabled}
             onToggleSound={setSoundEnabled}
+            autoFullscreen={autoFullscreen}
+            onToggleAutoFullscreen={handleToggleAutoFullscreen}
+            screenSizeMode={screenSizeMode}
+            onChangeScreenSizeMode={handleSetScreenSizeMode}
             onResetAll={handleResetToDefault}
             onOpenShortcuts={() => setIsShortcutsOpen(true)}
             onOpenTesting={() => setActiveScreen('testing')}
+            onOpenYouTubeLive={() => {
+              soundEffects.playSelectChime();
+              setIsYouTubeLiveModalOpen(true);
+            }}
           />
         )}
 
@@ -727,6 +974,9 @@ export default function App() {
           channels={channels.filter((c) => !c.isHidden)}
           recentChannels={recentChannels}
           previousChannel={previousChannel}
+          autoFullscreen={autoFullscreen}
+          initialScreenSize={screenSizeMode}
+          onToggleAutoFullscreen={handleToggleAutoFullscreen}
           onClose={() => {
             setActivePlayerItem(null);
             setIsPlayerMinimized(false);
@@ -736,6 +986,7 @@ export default function App() {
           onPrevChannel={handlePrevChannel}
           onRecallChannel={handleRecallChannel}
           onSelectChannel={handleSelectChannel}
+          onStreamResolved={handleStreamResolved}
           onToggleFavorite={() => {
             if (activePlayerItem.type === 'channel') {
               handleToggleFavoriteChannel(activePlayerItem.item.id);
@@ -831,6 +1082,20 @@ export default function App() {
       <KeyboardShortcutsModal
         isOpen={isShortcutsOpen}
         onClose={() => setIsShortcutsOpen(false)}
+      />
+
+      {/* YouTube Live Streams Explorer & Channel Hub */}
+      <YouTubeLiveModal
+        isOpen={isYouTubeLiveModalOpen}
+        onClose={() => setIsYouTubeLiveModalOpen(false)}
+        onPlayLiveStream={(channel) => {
+          setIsYouTubeLiveModalOpen(false);
+          handleSelectChannel(channel);
+        }}
+        onAddChannel={(channel) => {
+          handleAddYouTubeChannel(channel);
+        }}
+        existingChannels={channels}
       />
 
       {/* Network Connectivity / Offline Indicator */}

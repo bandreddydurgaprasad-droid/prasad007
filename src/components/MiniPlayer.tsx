@@ -1,8 +1,10 @@
-import React from 'react';
-import { Maximize2, X, ChevronLeft, ChevronRight, Star, Radio } from 'lucide-react';
-import { Channel, Movie } from '../types';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Maximize2, X, ChevronLeft, ChevronRight, Star, Radio, Loader2 } from 'lucide-react';
+import Hls from 'hls.js';
+import { Channel, Movie, StreamType } from '../types';
 import { soundEffects } from '../utils/sound';
-import { generateLogoUrl } from '../data/defaultChannels';
+import { extractYouTubeId } from '../data/defaultChannels';
+import { resolveInAppStream } from '../services/youtubeService';
 
 interface MiniPlayerProps {
   item: Channel | Movie;
@@ -29,26 +31,148 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
   const channel = isChannel ? (item as Channel) : null;
   const movie = !isChannel ? (item as Movie) : null;
 
-  const embedSource = (() => {
-    if (isChannel) {
-      return channel?.embedUrl || channel?.streamUrl || '';
-    }
-    const url = movie?.videoUrl || '';
-    if (url.includes('youtube.com') || url.includes('youtu.be')) {
-      let videoId = '';
-      if (url.includes('v=')) {
-        videoId = url.split('v=')[1]?.split('&')[0] || '';
-      } else if (url.includes('youtu.be/')) {
-        videoId = url.split('youtu.be/')[1]?.split('?')[0] || '';
-      } else if (url.includes('embed/')) {
-        videoId = url.split('embed/')[1]?.split('?')[0] || '';
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const hlsRef = useRef<Hls | null>(null);
+  const resolvedIdsRef = useRef<Set<string>>(new Set());
+  const [resolved, setResolved] = useState<{
+    itemId: string;
+    streamType: StreamType;
+    streamUrl: string;
+    embedUrl?: string;
+  } | null>(null);
+  const [isResolving, setIsResolving] = useState(false);
+
+  const activeOverride = resolved?.itemId === item.id ? resolved : null;
+  const effectiveUrl = activeOverride
+    ? activeOverride.streamUrl
+    : isChannel
+    ? channel?.streamUrl || channel?.originalUrl || ''
+    : movie?.videoUrl || '';
+
+  const ytVideoId = useMemo(() => {
+    const urlCandidates = [
+      effectiveUrl,
+      activeOverride?.embedUrl,
+      isChannel ? channel?.embedUrl : undefined,
+    ];
+    for (const c of urlCandidates) {
+      if (c) {
+        const id = extractYouTubeId(c);
+        if (id) return id;
       }
-      if (videoId) {
-        return `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=0&rel=0&modestbranding=1`;
-      }
     }
-    return url;
-  })();
+    return null;
+  }, [effectiveUrl, activeOverride, isChannel, channel]);
+
+  const effectiveType: StreamType = activeOverride
+    ? activeOverride.streamType
+    : effectiveUrl.includes('.m3u8')
+    ? 'hls'
+    : ytVideoId
+    ? 'youtube'
+    : isChannel
+    ? channel?.streamType || 'web'
+    : 'web';
+
+  const isHls = effectiveType === 'hls' || effectiveUrl.includes('.m3u8');
+
+  // Auto-resolve any unparsed web stream inside MiniPlayer
+  useEffect(() => {
+    if (effectiveType !== 'web' || isHls || ytVideoId) return;
+    if (resolvedIdsRef.current.has(item.id)) return;
+    resolvedIdsRef.current.add(item.id);
+
+    let cancelled = false;
+    setIsResolving(true);
+    resolveInAppStream({
+      name: isChannel ? channel?.name || '' : movie?.title || '',
+      url: effectiveUrl,
+    })
+      .then((res) => {
+        if (cancelled) return;
+        if (
+          res.resolved &&
+          res.streamUrl &&
+          (res.streamType === 'hls' || res.streamType === 'youtube' || res.streamType === 'embed')
+        ) {
+          setResolved({
+            itemId: item.id,
+            streamType: res.streamType,
+            streamUrl: res.streamUrl,
+            embedUrl: res.embedUrl,
+          });
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (!cancelled) setIsResolving(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [effectiveType, isHls, ytVideoId, item.id, effectiveUrl, isChannel, channel, movie]);
+
+  // HLS playback via hls.js for cross-browser compatibility
+  useEffect(() => {
+    if (!isHls || !effectiveUrl || !videoRef.current) return;
+
+    if (Hls.isSupported()) {
+      if (hlsRef.current) {
+        hlsRef.current.destroy();
+      }
+      const hls = new Hls({
+        enableWorker: true,
+        lowLatencyMode: true,
+      });
+      hls.loadSource(effectiveUrl);
+      hls.attachMedia(videoRef.current);
+      hls.on(Hls.Events.MANIFEST_PARSED, () => {
+        videoRef.current?.play().catch(() => {});
+      });
+      hls.on(Hls.Events.ERROR, (_ev, data) => {
+        if (!data.fatal) return;
+        if (data.type === Hls.ErrorTypes.NETWORK_ERROR) {
+          hls.startLoad();
+        } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR) {
+          hls.recoverMediaError();
+        }
+      });
+      hlsRef.current = hls;
+    } else if (videoRef.current.canPlayType('application/vnd.apple.mpegurl')) {
+      videoRef.current.src = effectiveUrl;
+      videoRef.current.play().catch(() => {});
+    }
+
+    return () => {
+      if (hlsRef.current) {
+        hlsRef.current.destroy();
+        hlsRef.current = null;
+      }
+    };
+  }, [isHls, effectiveUrl]);
+
+  const embedSource = useMemo(() => {
+    if (ytVideoId) {
+      const origin = typeof window !== 'undefined' && window.location.origin ? window.location.origin : '';
+      const params = new URLSearchParams({
+        autoplay: '1',
+        mute: '0',
+        rel: '0',
+        modestbranding: '1',
+        playsinline: '1',
+      });
+      if (origin) params.set('origin', origin);
+      return `https://www.youtube.com/embed/${ytVideoId}?${params.toString()}`;
+    }
+    if (effectiveType === 'embed') {
+      return activeOverride?.embedUrl || channel?.embedUrl || effectiveUrl;
+    }
+    if (!isChannel && movie?.videoUrl && !movie.videoUrl.includes('.m3u8')) {
+      return movie.videoUrl;
+    }
+    return '';
+  }, [ytVideoId, effectiveType, activeOverride, channel, effectiveUrl, isChannel, movie]);
 
   return (
     <div
@@ -97,9 +221,14 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
 
       {/* Mini Video Frame */}
       <div className="relative aspect-video w-full bg-black flex items-center justify-center overflow-hidden">
-        {channel?.streamUrl?.includes('.m3u8') ? (
+        {isResolving ? (
+          <div className="flex flex-col items-center justify-center text-center p-4">
+            <Loader2 className="w-6 h-6 text-orange-400 animate-spin mb-1" />
+            <span className="text-xs text-neutral-400">Tuning In-App Stream...</span>
+          </div>
+        ) : isHls ? (
           <video
-            src={channel.streamUrl}
+            ref={videoRef}
             className="w-full h-full object-contain"
             autoPlay
             playsInline
@@ -112,11 +241,12 @@ export const MiniPlayer: React.FC<MiniPlayerProps> = ({
             className="w-full h-full border-none pointer-events-auto"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
           />
         ) : (
           <div className="flex flex-col items-center justify-center text-center p-4">
             <Radio className="w-8 h-8 text-neutral-600 mb-1" />
-            <span className="text-xs text-neutral-400">Playing Live Audio & Video</span>
+            <span className="text-xs text-neutral-400">Playing Live Stream Inside App</span>
           </div>
         )}
       </div>

@@ -28,6 +28,7 @@ interface TVNavbarProps {
   isRemoteOpen: boolean;
   onToggleRemote: () => void;
   onOpenShortcuts?: () => void;
+  onOpenYouTubeLive?: () => void;
   focusedIndex: number;
 }
 
@@ -42,6 +43,7 @@ export const TVNavbar: React.FC<TVNavbarProps> = ({
   isRemoteOpen,
   onToggleRemote,
   onOpenShortcuts,
+  onOpenYouTubeLive,
 }) => {
   const [timeStr, setTimeStr] = useState('');
 
@@ -106,48 +108,23 @@ export const TVNavbar: React.FC<TVNavbarProps> = ({
       <nav className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto scrollbar-none py-0.5">
         {navItems.map((item) => {
           const isActive = activeScreen === item.id;
-          const isChannelsTab = item.id === 'channels';
-
-          if (isChannelsTab) {
-            return (
-              <button
-                key={item.id}
-                id={`tv-nav-tab-${item.id}`}
-                onClick={() => onSelectScreen(item.id)}
-                className={`flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 whitespace-nowrap bg-[#F8F9FA] text-neutral-900 shadow-md ${
-                  isActive
-                    ? 'ring-2 ring-orange-500 border-2 border-orange-500 shadow-orange-500/20 scale-[1.03] font-black'
-                    : 'border border-neutral-300/80 hover:bg-white hover:scale-[1.01]'
-                }`}
-                title="Browse all live Telugu IPTV channels"
-              >
-                <Tv className="w-4 h-4 text-orange-600 stroke-[2.5]" />
-                <span className="tracking-tight text-neutral-900 font-extrabold">{item.label}</span>
-                {item.badge !== undefined && (
-                  <span className="text-[10px] sm:text-xs font-mono font-black px-2 py-0.5 rounded-md bg-orange-500 text-black shadow-sm">
-                    {item.badge}
-                  </span>
-                )}
-              </button>
-            );
-          }
 
           return (
             <button
               key={item.id}
               id={`tv-nav-tab-${item.id}`}
               onClick={() => onSelectScreen(item.id)}
-              className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 whitespace-nowrap ${
+              className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 whitespace-nowrap shrink-0 ${
                 isActive
-                  ? 'bg-white text-neutral-900 shadow-lg border border-orange-500 ring-2 ring-orange-500/30 font-bold'
-                  : 'text-[#E0E0E0]/60 hover:text-white hover:bg-white/5 border border-transparent'
+                  ? 'bg-[#F8F9FA] text-neutral-900 shadow-lg border border-orange-500 ring-2 ring-orange-500/30 font-bold'
+                  : 'text-[#E0E0E0]/70 hover:text-white hover:bg-white/5 border border-transparent'
               }`}
             >
-              {item.icon}
+              <span className={isActive ? 'text-orange-600' : ''}>{item.icon}</span>
               <span>{item.label}</span>
               {item.badge !== undefined && (
                 <span
-                  className={`text-[9px] sm:text-[10px] font-mono font-bold px-1.5 py-0.5 rounded ${
+                  className={`text-[9px] sm:text-[10px] font-mono tabular-nums font-bold px-1.5 py-0.5 rounded ${
                     isActive
                       ? 'bg-orange-500 text-black'
                       : 'bg-white/10 text-white/60'
@@ -178,6 +155,21 @@ export const TVNavbar: React.FC<TVNavbarProps> = ({
 
         {/* PWA Direct Installation Button */}
         <PWAInstallButton />
+
+        {/* YouTube Live Streams Explorer Button */}
+        {onOpenYouTubeLive && (
+          <button
+            id="tv-btn-youtube-live-nav"
+            onClick={onOpenYouTubeLive}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-red-600/15 hover:bg-red-600/25 text-red-300 border border-red-500/30 group shadow-sm"
+            title="Explore & Stream YouTube Live Channels (YouTube API)"
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse group-hover:scale-125 transition-transform" />
+            <Radio className="w-3.5 h-3.5 text-red-500" />
+            <span className="hidden xl:inline">YouTube Live</span>
+            <span className="text-[9px] bg-red-500/20 px-1 py-0.2 rounded font-mono text-red-300">API</span>
+          </button>
+        )}
 
         {/* Remote Controller Toggle Button */}
         <button

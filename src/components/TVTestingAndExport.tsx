@@ -94,10 +94,10 @@ export const TVTestingAndExport: React.FC<TVTestingAndExportProps> = ({
     {
       id: 'pt-3',
       category: 'Reverse Tabnabbing',
-      title: 'External Links & Popouts Security',
-      description: 'Prevention of window.opener attacks on third-party live portals and YouTube streams.',
+      title: 'In-App Playback & Outbound Link Isolation',
+      description: 'Channels stream inside the app while any external reference links enforce strict tab isolation.',
       status: 'PASSED',
-      details: 'All outbound links and window.open popouts enforce rel="noopener noreferrer" and popout.opener = null, isolating browser tabs.',
+      details: 'Live TV channels stream natively inside the app via HLS/YouTube APIs without window.open popouts, and outbound links enforce rel="noopener noreferrer".',
     },
     {
       id: 'pt-4',
